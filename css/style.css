@@ -243,14 +243,14 @@ address{font-style:normal;display:grid;gap:8px}
 @media (max-width:760px){.faq summary{min-height:64px;padding:16px 0;font-size:1.06rem}.faq p{padding:0 0 24px}}
 
 /* ---------- Heron Varaa aika: sivun tärkein nappi, brändin punainen ----------
-   #d91a27 + valkoinen teksti = 5,1:1 kontrasti */
-.btn-hero{min-height:60px;padding:0 32px;font-size:1.125rem;font-weight:600;background:#d91a27;color:#fff}
-.btn-hero:hover{background:#c41521}
+   #a3141f (sama sävy kuin herokuvan punainen taustavalo) + valkoinen teksti = 8,2:1 kontrasti */
+.btn-hero{min-height:60px;padding:0 32px;font-size:1.125rem;font-weight:600;background:#a3141f;color:#fff}
+.btn-hero:hover{background:#8c111b}
 .hero .btn-ghost{min-height:60px;padding:0 28px}
 @media (max-width:760px){.btn-hero,.hero .btn-ghost{flex:1 1 100%}}
 /* Yläpalkin Varaa aika: sama punainen kuin heron napissa */
-.btn-red{background:#d91a27;color:#fff}
-.btn-red:hover{background:#c41521}
+.btn-red{background:#a3141f;color:#fff}
+.btn-red:hover{background:#8c111b}
 
 /* Logon STUDIO-sanan O on rengas (SVG logossa, väri tulee tekstin väristä) */
 .logo .ls{display:inline-flex;align-items:center}
