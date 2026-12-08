@@ -6,8 +6,8 @@ window.TINT = {
   yritys:   "TintStudio Automotive",  // virallinen nimi (YTJ)
   ytunnus:  "3588980-7",
   osoite:   "Uutiskuja 1 A 26, 01770 Vantaa", // käyntiosoite (postiosoite: Koverrinpolku 6, 01650 Vantaa)
-  puhelin:  "+358 40 000 0000",       // TODO
-  email:    "info@tintstudio.fi",     // TODO
+  puhelin:  "+358 44 737 7303",
+  email:    "kasper.auramo@gmail.com",
   aukiolo:  "Ma–Pe 9–17 · Ajanvarauksella", // TODO
   // Kalentio: yrityksen tunnus on osoitteen loppuosa, esim. kalentio.fi/tintstudio -> "tintstudio"
   kalentioTunnus: "tintstudio-automotive",
