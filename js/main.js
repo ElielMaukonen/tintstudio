@@ -53,7 +53,9 @@
   function onScroll() {
     var y = window.scrollY;
     header.classList.toggle('scrolled', y > 8);
-    if (sticky) sticky.classList.toggle('show', y > innerHeight * 0.7);
+    /* Piilotetaan yhteystietojen kohdalla, ettei palkki peitä lomaketta */
+    var yh = document.getElementById('yhteys');
+    if (sticky) sticky.classList.toggle('show', y > innerHeight * 0.7 && !(yh && yh.getBoundingClientRect().top < innerHeight * 0.85));
     ticking = false;
   }
   window.addEventListener('scroll', function () { if (!ticking) { requestAnimationFrame(onScroll); ticking = true; } }, { passive: true });
