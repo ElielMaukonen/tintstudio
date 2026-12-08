@@ -368,3 +368,4 @@ address{font-style:normal;display:grid;gap:8px}
 .terms li{display:flex;flex-direction:column;gap:4px;padding:16px 20px;border:1px solid var(--line);border-radius:12px;color:var(--text);font-size:.94rem}
 .terms b{font-weight:400;color:var(--muted);font-size:.82rem}
 @media (max-width:760px){.terms{grid-template-columns:1fr}}
+.proof{margin-top:20px;font-size:.9375rem;color:var(--text2);font-variant-numeric:tabular-nums}
