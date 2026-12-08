@@ -376,3 +376,5 @@ address{font-style:normal;display:grid;gap:8px}
 .stars{display:inline-flex;gap:2px;color:#f5b301}
 .stars svg{fill:currentColor}
 @media (max-width:760px){.proof{gap:24px}.proof-i b{font-size:1.625rem;gap:8px}.stars svg{width:15px;height:15px}}
+.proof-link{color:inherit;text-decoration:none}
+@media (hover:hover) and (pointer:fine){.proof-link:hover>span{color:var(--text);text-decoration:underline;text-underline-offset:4px}}
