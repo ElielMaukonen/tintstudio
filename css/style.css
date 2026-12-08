@@ -369,4 +369,10 @@ address{font-style:normal;display:grid;gap:8px}
 .terms li{display:flex;flex-direction:column;gap:4px;padding:16px 20px;border:1px solid var(--line);border-radius:12px;color:var(--text);font-size:.94rem}
 .terms b{font-weight:400;color:var(--muted);font-size:.82rem}
 @media (max-width:760px){.terms{grid-template-columns:1fr}}
-.proof{margin-top:20px;font-size:.9375rem;color:var(--text2);font-variant-numeric:tabular-nums}
+.proof{display:flex;gap:40px;margin-top:32px;padding-top:24px;border-top:1px solid var(--line)}
+.proof-i{display:flex;flex-direction:column;gap:4px}
+.proof-i b{display:flex;align-items:center;gap:12px;font-size:2rem;line-height:1.1;font-weight:500;color:var(--text);font-variant-numeric:tabular-nums}
+.proof-i>span{font-size:.9375rem;color:var(--text2)}
+.stars{display:inline-flex;gap:2px;color:#f5b301}
+.stars svg{fill:currentColor}
+@media (max-width:760px){.proof{gap:24px}.proof-i b{font-size:1.625rem;gap:8px}.stars svg{width:15px;height:15px}}
