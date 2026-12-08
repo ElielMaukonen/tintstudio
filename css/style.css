@@ -301,7 +301,7 @@ address{font-style:normal;display:grid;gap:8px}
 @media (max-width:760px){.tinter-view{min-height:0;aspect-ratio:752/596}.tinter-ctrl{padding:20px;gap:20px}.readout-num{font-size:2.75rem}.meters div{grid-template-columns:112px 1fr}.seg button{min-height:44px}.tag{top:10px;font-size:.75rem}.tag-l{left:10px}.tag-r{right:10px}}
 @media (prefers-reduced-transparency:reduce){.tag{background:var(--bg)}}
 /* Työt ilman kuvia: matala rivi. Kun config.js:n tyot-listaan lisätään kuvia, osio kasvaa itsestään */
-#tyot:has(.gallery:empty){padding:64px 0}
+#tyot:has(.gallery:empty){padding:64px 0 32px}
 #tyot:has(.gallery:empty) .sec-head{margin-bottom:0;align-items:center}
 
 
@@ -313,3 +313,5 @@ address{font-style:normal;display:grid;gap:8px}
 .form .check input:focus-visible{outline:2px solid rgba(255,255,255,.6);outline-offset:2px}
 .form select{appearance:none;padding-right:44px;cursor:pointer;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath d='M2 4.5l4 4 4-4' fill='none' stroke='%23a3a4aa' stroke-width='1.5'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 16px center}
 .about-img img{display:block;width:100%;height:auto}
+.about-img img{aspect-ratio:4/3;object-fit:cover;object-position:50% 35%}
+#tyot:has(.gallery:empty)~#meista{padding-top:32px}
