@@ -339,8 +339,8 @@ address{font-style:normal;display:grid;gap:8px}
   #ukk.tabs .faq summary::after{width:32px;height:32px;border:0;background:linear-gradient(currentColor,currentColor) center/12px 1.5px no-repeat,linear-gradient(currentColor,currentColor) center/1.5px 12px no-repeat;transform:rotate(-45deg) scale(.0001);opacity:0}
   #ukk.tabs .faq details.cur summary{background:var(--s2);color:var(--text);box-shadow:inset 0 0 0 1px var(--line2)}
   #ukk.tabs .faq details.cur summary::after{opacity:1;transform:none;background:linear-gradient(currentColor,currentColor) center/12px 1.5px no-repeat;-webkit-mask:none}
-  #ukk.tabs .faq-panel{display:flex;flex-direction:column;grid-column:2;grid-row:1 / span 2;align-self:stretch;min-height:420px;padding:48px;border:1px solid var(--line);border-radius:var(--r-panel);background:linear-gradient(180deg,var(--s2),#0d0e10)}
-  .faq-n{margin:0 0 auto;font:.85rem/1 var(--wide);letter-spacing:.08em;color:var(--muted);font-variant-numeric:tabular-nums}
+  #ukk.tabs .faq-panel{display:flex;flex-direction:column;grid-column:2;grid-row:1 / span 2;align-self:stretch;min-height:420px;padding:48px;border:1px solid var(--line);border-radius:var(--r-panel);background:linear-gradient(180deg,rgba(13,14,16,.85) 0%,rgba(13,14,16,.35) 24%,rgba(13,14,16,.45) 45%,rgba(13,14,16,.92) 64%,#0d0e10 78%),url(../assets/ukk-m2-1000.webp) center top/cover no-repeat,#0d0e10}
+  .faq-n{margin:0 0 auto;font:.85rem/1 var(--wide);letter-spacing:.08em;color:var(--text2);font-variant-numeric:tabular-nums}
   .faq-panel h3{margin:48px 0 16px;font-size:clamp(1.5rem,2.2vw,2rem);line-height:1.2;font-weight:500;max-width:22ch}
   .faq-a{margin:0;color:var(--text2);font-size:1.06rem;line-height:1.7;max-width:56ch}
   .faq-panel.swap h3,.faq-panel.swap .faq-a,.faq-panel.swap .faq-n{opacity:0;transform:translateY(6px)}
