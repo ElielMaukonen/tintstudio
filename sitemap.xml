@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://tintstudio.fi/</loc></url>
-  <url><loc>https://tintstudio.fi/tietosuoja.html</loc></url>
-  <url><loc>https://tintstudio.fi/evasteet.html</loc></url>
-  <url><loc>https://tintstudio.fi/kayttoehdot.html</loc></url>
+  <url><loc>https://tintstudio.fi/</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://tintstudio.fi/tietosuoja.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://tintstudio.fi/evasteet.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://tintstudio.fi/kayttoehdot.html</loc><lastmod>2026-12-09</lastmod></url>
 </urlset>
