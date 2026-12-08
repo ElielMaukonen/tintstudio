@@ -59,7 +59,7 @@ p{margin:0}
 .burger[aria-expanded="true"] span:last-child{transform:translateY(-3.75px) rotate(-45deg)}
 
 /* ---------- Hero ---------- */
-.hero{padding:120px 0 112px}
+.hero{padding:120px 0 24px}
 .hero-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:32px;align-items:center}
 .hero-car{margin:0}
 .hero-car img{width:100%;height:auto;-webkit-mask-image:radial-gradient(ellipse 50% 50% at 50% 50%,#000 62%,transparent 100%);mask-image:radial-gradient(ellipse 50% 50% at 50% 50%,#000 62%,transparent 100%)}
@@ -182,12 +182,12 @@ address{font-style:normal;display:grid;gap:8px}
 /* ---------- Mobiili ---------- */
 @media (max-width:960px){
   .tinter,.contact,.about{grid-template-columns:1fr}
-  .hero{padding:72px 0 80px}
+  .hero{padding:72px 0 16px}
   .services,.quotes,.gallery{grid-template-columns:1fr}
   .section{padding:80px 0}
 }
 @media (max-width:760px){
-  .hero{padding:48px 0 72px}
+  .hero{padding:48px 0 16px}
   .hero-grid{grid-template-columns:1fr}
   .hero-car{margin:0 -20px}
   .hero h1{max-width:none}
@@ -251,12 +251,12 @@ address{font-style:normal;display:grid;gap:8px}
 
 /* ---------- Heron Varaa aika: sivun tärkein nappi, brändin punainen ----------
    #d91a27 + valkoinen teksti = 5,1:1 kontrasti */
-.btn-hero{min-height:60px;padding:0 32px;font-size:1.125rem;font-weight:600;background:#d91a27;color:#fff;box-shadow:0 8px 24px -8px rgba(217,26,39,.55)}
+.btn-hero{min-height:60px;padding:0 32px;font-size:1.125rem;font-weight:600;background:#d91a27;color:#fff}
 .btn-hero:hover{background:#c41521}
 .hero .btn-ghost{min-height:60px;padding:0 28px}
 @media (max-width:760px){.btn-hero,.hero .btn-ghost{flex:1 1 100%}}
 /* Yläpalkin Varaa aika: sama punainen kuin heron napissa */
-.btn-red{background:#d91a27;color:#fff;box-shadow:0 0 0 1px rgba(255,46,59,.35),0 4px 16px -4px rgba(217,26,39,.6)}
+.btn-red{background:#d91a27;color:#fff}
 .btn-red:hover{background:#c41521}
 
 /* Logon STUDIO-sanan O on rengas (SVG logossa, väri tulee tekstin väristä) */
@@ -307,3 +307,6 @@ address{font-style:normal;display:grid;gap:8px}
 @media (max-width:960px){.tinter{grid-template-columns:1fr}.tinter-view{min-height:0;aspect-ratio:752/596}.tinter-ctrl{border-left:0;border-top:1px solid var(--line)}}
 @media (max-width:760px){.tinter-view{min-height:0;aspect-ratio:752/596}.tinter-ctrl{padding:20px;gap:20px}.readout-num{font-size:2.75rem}.meters div{grid-template-columns:112px 1fr}.seg button{min-height:44px}.tag{top:10px;font-size:.75rem}.tag-l{left:10px}.tag-r{right:10px}}
 @media (prefers-reduced-transparency:reduce){.tag{background:var(--bg)}}
+/* Työt ilman kuvia: matala rivi. Kun config.js:n tyot-listaan lisätään kuvia, osio kasvaa itsestään */
+#tyot:has(.gallery:empty){padding:64px 0}
+#tyot:has(.gallery:empty) .sec-head{margin-bottom:0;align-items:center}
