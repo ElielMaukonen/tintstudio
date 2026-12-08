@@ -86,10 +86,24 @@
   /* Kalvon peittävyys kuvassa: 5 % ≈ lähes musta, 70 % = kevyt sävy */
   function tintOf(vlt) { return vlt >= 100 ? 0 : Math.min(0.94, 0.12 + (1 - vlt / 100) * 0.86); }
 
-  var svg = $('#tintSvg'), seg = $('.seg'), chips = $$('.seg button'), cur = 2;
+  /* Ulkoa katsottuna sisätila on hämärämpi kuin katu, joten kalvo peittää enemmän */
+  function tintOut(vlt) { return vlt >= 100 ? 0 : Math.min(0.97, 0.4 + (1 - vlt / 100) * 0.62); }
+  var svg = $('#tintSvg'), seg = $('.seg'), chips = $$('.seg button'), cur = 2, view = 'in';
+  var tview = $('.tinter-view'), vbtns = $$('.view-seg button');
+  vbtns.forEach(function (b) {
+    b.addEventListener('click', function () {
+      view = b.dataset.view;
+      tview.classList.toggle('out', view === 'out');
+      vbtns.forEach(function (x) { var on = x === b; x.classList.toggle('on', on); x.setAttribute('aria-pressed', on); });
+      svg.setAttribute('aria-label', view === 'out'
+        ? 'Auton takasivuikkuna ulkoa katsottuna. Vasemmalla lasi ilman kalvoa, oikealla valittu tummennus.'
+        : 'Auton takasivuikkuna sisältä katsottuna iltakadulle. Vasemmalla lasi ilman kalvoa, oikealla valittu tummennus.');
+      setTint(cur);
+    });
+  });
   function setTint(i) {
     cur = i; var L = LEVELS[i];
-    svg.style.setProperty('--tint', tintOf(L.vlt).toFixed(2));
+    svg.style.setProperty('--tint', (view === 'out' ? tintOut(L.vlt) : tintOf(L.vlt)).toFixed(2));
     seg.style.setProperty('--i', i);
     $('#vltNum').textContent = L.vlt === 100 ? '100' : L.vlt;
     $('#vltName').textContent = L.name;

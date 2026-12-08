@@ -310,3 +310,16 @@ address{font-style:normal;display:grid;gap:8px}
 /* Työt ilman kuvia: matala rivi. Kun config.js:n tyot-listaan lisätään kuvia, osio kasvaa itsestään */
 #tyot:has(.gallery:empty){padding:64px 0}
 #tyot:has(.gallery:empty) .sec-head{margin-bottom:0;align-items:center}
+
+/* Sisältä / ulkoa -näkymä */
+.scene .v-out,.scene .v-refl{opacity:0;transition:opacity .4s var(--ease)}
+.scene .v-in{transition:opacity .4s var(--ease)}
+.tinter-view.out .v-in{opacity:0}
+.tinter-view.out .v-out{opacity:1}
+.tinter-view.out .v-refl{opacity:.08}
+.view-seg{position:absolute;left:50%;bottom:20px;z-index:4;transform:translateX(-50%);display:flex;padding:3px;border-radius:10px;background:rgba(5,5,6,.78);box-shadow:inset 0 0 0 1px rgba(255,255,255,.1)}
+.view-seg button{min-height:36px;min-width:88px;padding:0 14px;border:0;border-radius:7px;background:none;color:var(--text2);font:500 .88rem var(--head);cursor:pointer;transition:background-color .2s var(--ease),color .2s var(--ease)}
+.view-seg button.on{background:var(--s2);color:var(--text);box-shadow:inset 0 0 0 1px var(--line2)}
+@media (hover:hover) and (pointer:fine){.view-seg button:not(.on):hover{color:var(--text)}}
+@media (max-width:760px){.view-seg{bottom:12px}.view-seg button{min-height:40px;min-width:80px}}
+@media (prefers-reduced-transparency:reduce){.view-seg{background:var(--bg)}}
