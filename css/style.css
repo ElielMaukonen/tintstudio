@@ -294,3 +294,6 @@ address{font-style:normal;display:grid;gap:8px}
 @media (hover:hover) and (pointer:fine){.btn-hero:hover span{transform:translateX(3px)}}
 .hero .btn-ghost{min-height:60px;padding:0 28px}
 @media (max-width:760px){.btn-hero,.hero .btn-ghost{flex:1 1 100%}}
+/* Yläpalkin Varaa aika: sama punainen kuin heron napissa */
+.btn-red{background:#d91a27;color:#fff;box-shadow:0 0 0 1px rgba(255,46,59,.35),0 4px 16px -4px rgba(217,26,39,.6)}
+.btn-red:hover{background:#c41521}
