@@ -188,18 +188,38 @@
       </div>
     </section>
 
-    <!-- ============ UKK ============ -->
+    <!-- ============ UKK ============
+         Jokainen kysymys on kuin kalvonäyte: vasemman reunan näyte tummuu 70 %:sta 5 %:iin.
+         Uusi kysymys: kopioi yksi <details>-lohko. --t on näytteen tummuus 0–1.
+         TODO: tarkista asiakkaan kanssa vastausten 3 ja 4 sisältö (kuivumisaika). -->
     <section class="section alt" id="ukk">
-      <div class="wrap narrow">
-        <header class="sec-head"><h2>Usein kysyttyä</h2></header>
+      <div class="wrap faq-grid">
+        <header class="faq-intro">
+          <h2>Usein kysyttyä</h2>
+          <p class="sub">Viisi kysymystä, viisi sävyä. Puuttuuko sinun kysymyksesi?</p>
+          <a class="btn btn-ghost" href="#yhteys">Kysy meiltä</a>
+        </header>
         <div class="faq">
-          <details><summary>Mitä tummennus maksaa?</summary><p>Hinta riippuu automallista ja ikkunoiden määrästä. Katso alkuhinnat hinnastosta tai pyydä tarjous lomakkeella.</p></details>
-          <details><summary>Onko tummennus laillinen?</summary><p>Takaikkunat ja takasivuikkunat saa tummentaa. Tuulilasiin ja etusivuikkunoihin jälkiasennettua kalvoa ei saa laittaa, ja niiden valonläpäisyn on oltava vähintään 70 %. Jos takalasissa on kolmas jarruvalo, sen kohdalle jätetään kalvoon aukko.</p></details>
-          <details><summary>Miten tummennettuja ikkunoita pestään?</summary><p>Pehmeällä liinalla ja miedolla pesuaineella. Vältä ammoniakkia sisältäviä lasinpesuaineita ja hankaavia sieniä, koska ne voivat vahingoittaa kalvoa.</p></details>
-          <!-- TODO: lisää kun tiedot saadaan
-          <details><summary>Kauanko asennus kestää?</summary><p></p></details>
-          <details><summary>Milloin ikkunat saa laskea alas?</summary><p></p></details>
-          <details><summary>Onko tummennuksella takuu?</summary><p></p></details> -->
+          <details style="--t:0.38">
+            <summary><span class="faq-sw" aria-hidden="true"><i>70&nbsp;%</i></span><span class="faq-q">Mitä tummennus maksaa?</span></summary>
+            <p>Hinta riippuu automallista ja siitä, montako ikkunaa tummennetaan. Alkuhinnat löytyvät hinnastosta. Jos auto on harvinaisempi, pyydä tarjous lomakkeella, niin saat hinnan ennen kuin sitoudut mihinkään.</p>
+          </details>
+          <details style="--t:0.55">
+            <summary><span class="faq-sw" aria-hidden="true"><i>50&nbsp;%</i></span><span class="faq-q">Onko tummennus laillinen?</span></summary>
+            <p>Takaa kyllä. Takasivuikkunat ja takalasin saa tummentaa niin tummaksi kuin haluat. Tuulilasiin ja etusivuikkunoihin jälkiasennettua kalvoa ei saa laittaa, ja niiden valonläpäisyn on oltava vähintään 70 %. Jos takalasissa on kolmas jarruvalo, sen kohdalle jätetään kalvoon aukko.</p>
+          </details>
+          <details style="--t:0.68">
+            <summary><span class="faq-sw" aria-hidden="true"><i>35&nbsp;%</i></span><span class="faq-q">Näkeekö tumman kalvon läpi pimeällä?</span></summary>
+            <p>Sisältä ulos näkee yllättävän hyvin, ulkoa sisään ei. Tummimmalla 5 %:n limosävyllä peruuttaminen pimeällä vaatii kuitenkin totuttelua. Jos ajat paljon iltaisin, 20–35 % on hyvä kompromissi. Kokeile eroa sivun sävykokeilussa.</p>
+          </details>
+          <details style="--t:0.81">
+            <summary><span class="faq-sw" aria-hidden="true"><i>20&nbsp;%</i></span><span class="faq-q">Milloin ikkunoita saa avata asennuksen jälkeen?</span></summary>
+            <p>Kalvon liima kuivuu muutaman päivän. Pidä takasivuikkunat kiinni sen ajan, ettei reuna irtoa. Pienet vesikuplat ja pieni samentuma ovat kuivumisvaiheessa normaaleja ja häviävät itsestään.</p>
+          </details>
+          <details style="--t:0.94">
+            <summary><span class="faq-sw" aria-hidden="true"><i>5&nbsp;%</i></span><span class="faq-q">Miten tummennettuja ikkunoita pestään?</span></summary>
+            <p>Pehmeällä liinalla ja miedolla pesuaineella. Jätä ammoniakkia sisältävät lasinpesuaineet ja hankaavat sienet kaappiin, koska ne voivat vahingoittaa kalvoa. Tai tuo auto meille pesuun, niin hoidetaan sekin.</p>
+          </details>
         </div>
       </div>
     </section>
