@@ -73,14 +73,13 @@
   /* ---------- Tummennustasot ----------
      vlt = valonläpäisy %, priv/heat/night = suuntaa antavat mittarit 0–100.
      Lakihuomiot: Traficomin rakennemääräys, tuulilasi ja etusivuikkunat väh. 70 %, jälkiasennettu kalvo kielletty. */
-  var REAR = 'Takasivuikkunat ja takalasi. Tuulilasiin ja etusivuikkunoihin kalvoa ei saa asentaa.';
   var LEVELS = [
-    { vlt: 5,   name: 'Limo',         priv: 98, heat: 90, night: 25,  desc: 'Lähes musta. Sisälle ei näe päivälläkään, ja peruutus pimeällä vaatii tottumista.', law: REAR },
-    { vlt: 20,  name: 'Tumma',        priv: 85, heat: 75, night: 45,  desc: 'Selvästi tumma. Hyvä yksityisyys ja vähemmän kuumuutta kesällä.', law: REAR },
-    { vlt: 35,  name: 'Keskitumma',   priv: 65, heat: 60, night: 65,  desc: 'Tasapaino ulkonäön ja näkyvyyden välillä. Sävy erottuu, mutta pimeällä näkee vielä hyvin.', law: REAR },
-    { vlt: 50,  name: 'Vaalea',       priv: 45, heat: 48, night: 80,  desc: 'Hillitty sävy. Vähentää häikäisyä ja kuumuutta, ulkonäkö muuttuu vain vähän.', law: REAR },
-    { vlt: 70,  name: 'Kirkas suoja', priv: 20, heat: 35, night: 92,  desc: 'Lähes huomaamaton. Suodattaa UV-säteilyä ja lämpöä ilman, että ulkonäkö muuttuu.', law: REAR },
-    { vlt: 100, name: 'Ei kalvoa',    priv: 0,  heat: 0,  night: 100, desc: 'Alkuperäinen lasi ilman kalvoa. Vertaa tummempiin sävyihin.', law: '' }
+    { vlt: 5,   name: 'Limo',         priv: 98, heat: 90, night: 25,  desc: 'Lähes musta. Sisälle ei näe päivälläkään, ja peruutus pimeällä vaatii tottumista.' },
+    { vlt: 20,  name: 'Tumma',        priv: 85, heat: 75, night: 45,  desc: 'Selvästi tumma. Hyvä yksityisyys ja vähemmän kuumuutta kesällä.' },
+    { vlt: 35,  name: 'Keskitumma',   priv: 65, heat: 60, night: 65,  desc: 'Tasapaino ulkonäön ja näkyvyyden välillä. Sävy erottuu, mutta pimeällä näkee vielä hyvin.' },
+    { vlt: 50,  name: 'Vaalea',       priv: 45, heat: 48, night: 80,  desc: 'Hillitty sävy. Vähentää häikäisyä ja kuumuutta, ulkonäkö muuttuu vain vähän.' },
+    { vlt: 70,  name: 'Kirkas suoja', priv: 20, heat: 35, night: 92,  desc: 'Lähes huomaamaton. Suodattaa UV-säteilyä ja lämpöä ilman, että ulkonäkö muuttuu.' },
+    { vlt: 100, name: 'Ei kalvoa',    priv: 0,  heat: 0,  night: 100, desc: 'Alkuperäinen lasi ilman kalvoa. Vertaa tummempiin sävyihin.' }
   ];
   /* Kalvon peittävyys kuvassa: 5 % ≈ lähes musta, 70 % = kevyt sävy */
 
@@ -102,8 +101,6 @@
     $('#vltName').textContent = L.name;
     $('#tagFilm').textContent = L.vlt === 100 ? 'Ei kalvoa' : 'Kalvo ' + L.vlt + ' %';
     $('#tintDesc').textContent = L.desc;
-    $('#tintLaw').textContent = L.law;
-    $('#tintLaw').style.visibility = L.law ? '' : 'hidden';
     $('#mPriv').style.width = L.priv + '%';
     $('#mHeat').style.width = L.heat + '%';
     $('#mNight').style.width = L.night + '%';
@@ -119,7 +116,7 @@
   /* Lukitaan tekstien korkeus pisimmän sävyn mukaan, jotta paneeli ja kuva
      eivät muuta kokoa sävyä vaihdettaessa */
   function lockHeights() {
-    [['#tintDesc', 'desc'], ['#tintLaw', 'law']].forEach(function (a) {
+    [['#tintDesc', 'desc']].forEach(function (a) {
       var el = $(a[0]), keep = el.textContent, max = 0;
       el.style.minHeight = '0';
       LEVELS.forEach(function (L) { el.textContent = L[a[1]] || ' '; max = Math.max(max, el.offsetHeight); });
