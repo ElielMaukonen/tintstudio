@@ -364,3 +364,7 @@ address{font-style:normal;display:grid;gap:8px}
 .pl .pl-head .pl-p{font-weight:400}
 @media (hover:hover) and (pointer:fine){.pl li:not(.pl-head){transition:background-color .2s var(--ease)}.pl li:not(.pl-head):hover{background:linear-gradient(90deg,transparent,rgba(255,255,255,.03) 20%,rgba(255,255,255,.03) 80%,transparent)}}
 @media (max-width:760px){.pl li{grid-template-columns:minmax(0,1fr) auto;row-gap:2px}.pl-d{grid-column:1;grid-row:2;font-size:.85rem}.pl-p{grid-column:2;grid-row:1 / span 2}.pl .pl-head{display:none}}
+.terms{list-style:none;margin:24px 0 16px;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.terms li{display:flex;flex-direction:column;gap:4px;padding:16px 20px;border:1px solid var(--line);border-radius:12px;color:var(--text);font-size:.94rem}
+.terms b{font-weight:400;color:var(--muted);font-size:.82rem}
+@media (max-width:760px){.terms{grid-template-columns:1fr}}
