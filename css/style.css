@@ -35,8 +35,8 @@ p{margin:0}
 .logo .lt i{font-style:inherit}
 .logo .lt i:nth-child(1){color:#fff}.logo .lt i:nth-child(2){color:#bcbec2}.logo .lt i:nth-child(3){color:#76797f}.logo .lt i:nth-child(4){color:#3d4047}
 .logo .ls{font:.15em var(--wide);letter-spacing:.9em;padding-left:.9em;color:var(--red);margin-top:.35em}
-.logo-sm{font-size:32px}
-.logo-sm .ls{font-size:7px;letter-spacing:.75em;padding-left:.75em}
+.logo-sm{font-size:40px}
+.logo-sm .ls{font-size:8.5px;letter-spacing:.75em;padding-left:.75em}
 
 /* ---------- Napit ---------- */
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:12px 24px;border-radius:var(--r-ctrl);border:1px solid transparent;background:var(--text);color:var(--bg);font:500 1rem var(--head);text-decoration:none;cursor:pointer;transition:background-color .2s var(--ease),border-color .2s var(--ease),color .2s var(--ease),transform .1s var(--ease)}
