@@ -8,7 +8,7 @@
 :root{
   --bg:#0b0b0c; --s1:#131315; --s2:#1a1a1d; --line:rgba(255,255,255,.08); --line2:rgba(255,255,255,.14);
   --text:#f2f2f3; --text2:#a3a4aa; --muted:#7c7d84;
-  --red:#ff2e3b;
+  --red:#a3141f;
   --r-ctrl:10px; --r-card:16px; --r-panel:20px;
   --head:"Exo2",system-ui,sans-serif; --wide:"Michroma",var(--head);
   --ease:cubic-bezier(.2,.7,.2,1);
