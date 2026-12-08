@@ -316,3 +316,12 @@ address{font-style:normal;display:grid;gap:8px}
 @media (hover:hover) and (pointer:fine){.view-seg button:not(.on):hover{color:var(--text)}}
 @media (max-width:760px){.view-seg{bottom:12px}.view-seg button{min-height:44px;min-width:80px}}
 @media (prefers-reduced-transparency:reduce){.view-seg{background:var(--bg)}}
+
+/* Lomake: oma valintaruutu ja valikon nuoli */
+.form .check input{appearance:none;flex:none;width:20px;height:20px;margin:2px 0 0;border:1px solid var(--line2);border-radius:5px;background:var(--bg);display:grid;place-content:center;cursor:pointer;transition:background-color .2s var(--ease),border-color .2s var(--ease)}
+.form .check input::after{content:"";width:10px;height:6px;border:solid #fff;border-width:0 0 1.5px 1.5px;transform:translateY(-1px) rotate(-45deg);opacity:0;transition:opacity .15s var(--ease)}
+.form .check input:checked{background:var(--s2);border-color:rgba(255,255,255,.5)}
+.form .check input:checked::after{opacity:1}
+.form .check input:focus-visible{outline:2px solid rgba(255,255,255,.6);outline-offset:2px}
+.form select{appearance:none;padding-right:44px;cursor:pointer;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath d='M2 4.5l4 4 4-4' fill='none' stroke='%23a3a4aa' stroke-width='1.5'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 16px center}
+.about-img img{display:block;width:100%;height:auto}
