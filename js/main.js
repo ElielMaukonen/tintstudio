@@ -104,7 +104,7 @@
     $('#tagFilm').textContent = L.vlt === 100 ? 'Ei kalvoa' : 'Kalvo ' + L.vlt + ' %';
     $('#tintDesc').textContent = L.desc;
     $('#tintLaw').textContent = L.law;
-    $('#tintLaw').hidden = !L.law;
+    $('#tintLaw').style.visibility = L.law ? '' : 'hidden';
     $('#mPriv').style.width = L.priv + '%';
     $('#mHeat').style.width = L.heat + '%';
     $('#mNight').style.width = L.night + '%';
@@ -117,6 +117,18 @@
     if (!d) return; e.preventDefault();
     var n = Math.max(0, Math.min(LEVELS.length - 1, cur + d)); setTint(n); chips[n].focus();
   });
+  /* Lukitaan tekstien korkeus pisimmän sävyn mukaan, jotta paneeli ja kuva
+     eivät muuta kokoa sävyä vaihdettaessa */
+  function lockHeights() {
+    [['#tintDesc', 'desc'], ['#tintLaw', 'law']].forEach(function (a) {
+      var el = $(a[0]), keep = el.textContent, max = 0;
+      el.style.minHeight = '0';
+      LEVELS.forEach(function (L) { el.textContent = L[a[1]] || ' '; max = Math.max(max, el.offsetHeight); });
+      el.textContent = keep; el.style.minHeight = max + 'px';
+    });
+  }
+  lockHeights();
+  var lhT; addEventListener('resize', function () { clearTimeout(lhT); lhT = setTimeout(lockHeights, 150); });
   setTint(2);
 
   /* Vertailun jakaja: vasemmalla lasi ilman kalvoa, oikealla kalvo */
