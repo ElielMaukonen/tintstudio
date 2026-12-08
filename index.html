@@ -19,7 +19,7 @@
   <meta property="og:locale" content="fi_FI">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="preload" href="fonts/exo2-900i.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="css/style.css?v=20261208o">
+  <link rel="stylesheet" href="css/style.css?v=20261208p">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -92,8 +92,11 @@
               </defs>
               <rect x="-600" y="-400" width="2040" height="1500" fill="#08080a"/>
               <image href="assets/m2-sivu-1600.webp" x="60" y="61" width="720" height="570"/>
-              <!-- Kalvo: sama kuva tummennettuna lasin kohdalla, jolloin heijastukset säilyvät -->
-              <g clip-path="url(#carwin)"><g clip-path="url(#film)"><image class="film" href="assets/m2-sivu-1600.webp" x="60" y="61" width="720" height="570"/></g></g>
+              <!-- Kalvo: musta kerros (peittävyys JS:stä) + ohut kopio kuvasta, jotta heijastukset näkyvät kalvon läpi -->
+              <g clip-path="url(#carwin)"><g clip-path="url(#film)">
+                <rect class="film" id="filmShade" x="0" y="0" width="840" height="660" fill="#030304" opacity=".8"/>
+                <image id="filmRefl" href="assets/m2-sivu-1600.webp" x="60" y="61" width="720" height="570" opacity=".16"/>
+              </g></g>
             </svg>
             <span class="tag tag-l">Ilman kalvoa</span>
             <span class="tag tag-r" id="tagFilm">Kalvo 35 %</span>
@@ -118,7 +121,7 @@
             </dl>
             <p class="tint-desc" id="tintDesc"></p>
             <p class="tint-law" id="tintLaw"></p>
-            <a class="btn js-book" data-palvelu="takalasit" href="https://kalentio.fi/tintstudio-automotive" target="_blank" rel="noopener">Varaa tämä sävy</a>
+            <a class="btn js-book" data-palvelu="takalasit" href="https://kalentio.fi/tintstudio-automotive" target="_blank" rel="noopener">Varaa aika</a>
           </div>
         </div>
         <p class="fine">Vedä jakajaa vertaillaksesi. Näyte on suuntaa antava. Lopputulos riippuu auton lasista, valosta ja kalvosta. Mittarit ovat vertailua varten, eivät valmistajan arvoja.</p>
@@ -309,7 +312,7 @@
 
   <a class="sticky-book btn js-book" href="https://kalentio.fi/tintstudio-automotive" target="_blank" rel="noopener">Varaa aika</a>
 
-  <script src="js/config.js?v=20261208o"></script>
-  <script src="js/main.js?v=20261208o"></script>
+  <script src="js/config.js?v=20261208p"></script>
+  <script src="js/main.js?v=20261208p"></script>
 </body>
 </html>
