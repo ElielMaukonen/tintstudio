@@ -10,7 +10,7 @@ window.TINT = {
   email:    "info@tintstudio.fi",     // TODO
   aukiolo:  "Ma–Pe 9–17 · Ajanvarauksella", // TODO
   // Kalentio: yrityksen tunnus on osoitteen loppuosa, esim. kalentio.fi/tintstudio -> "tintstudio"
-  kalentioTunnus: "TODO",
+  kalentioTunnus: "tintstudio-automotive",
   // Palveluiden id:t Kalentiosta. Kun id on annettu, nappi avaa varauksen suoraan tällä palvelulla.
   // Jätä tyhjäksi, niin asiakas valitsee palvelun itse.
   kalentioPalvelut: { takalasit: "", kokoAuto: "", pesu: "" },
