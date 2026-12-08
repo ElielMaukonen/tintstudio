@@ -97,7 +97,7 @@
     svg.style.setProperty('--tint', t.toFixed(2));
     /* Asetetaan suoraan SVG-attribuuteiksi: toimii myös Safarissa */
     $('#filmShade').setAttribute('opacity', (t * 0.96).toFixed(2));
-    $('#filmRefl').setAttribute('opacity', t ? (0.08 + (1 - t) * 0.25).toFixed(2) : '0');
+    $('#filmRefl').setAttribute('opacity', t ? (0.04 + (1 - t) * 0.3).toFixed(2) : '0');
     seg.style.setProperty('--i', i);
     $('#vltNum').textContent = L.vlt === 100 ? '100' : L.vlt;
     $('#vltName').textContent = L.name;
