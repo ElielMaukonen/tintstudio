@@ -181,7 +181,7 @@
   var items = [].slice.call(list.querySelectorAll('details')), mq = matchMedia('(min-width:961px)'), cur = 0;
   function show(i, anim) {
     cur = i;
-    items.forEach(function (d, j) { d.classList.toggle('cur', j === i); d.querySelector('summary').setAttribute('aria-selected', j === i); });
+    items.forEach(function (d, j) { d.classList.toggle('cur', j === i); var sm = d.querySelector('summary'); if (j === i) sm.setAttribute('aria-current', 'true'); else sm.removeAttribute('aria-current'); });
     var fill = function () {
       document.getElementById('faqN').textContent = (i + 1) + ' / ' + items.length;
       document.getElementById('faqH').textContent = items[i].querySelector('.faq-q').textContent;
