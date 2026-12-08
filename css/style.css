@@ -164,7 +164,7 @@ input[type=range]:focus-visible::-webkit-slider-thumb{box-shadow:0 0 0 2px var(-
 .contact{display:grid;grid-template-columns:5fr 7fr;gap:40px;align-items:start}
 address{font-style:normal;display:grid;gap:8px}
 .addr{color:var(--text2)}
-.big-link{font-size:1.4rem;font-weight:500;text-decoration:none}
+.big-link{font-size:1.4rem;font-weight:500;text-decoration:none;display:inline-block;padding-block:8px}
 .big-link:hover{text-decoration:underline;text-underline-offset:4px;text-decoration-color:var(--line2)}
 .social{display:flex;gap:8px;margin:24px 0}
 .soc{width:44px;height:44px;display:grid;place-items:center;border-radius:var(--r-ctrl);border:1px solid var(--line);color:var(--text2);transition:color .2s var(--ease),border-color .2s var(--ease)}
@@ -263,8 +263,7 @@ address{font-style:normal;display:grid;gap:8px}
 /* ---------- Mouseover (vain hiirelle, ei puhelimen kosketukselle) ---------- */
 .btn,.btn-ghost,.chips button,.soc,.nav a,.service,.shot img,.faq summary,.logo,.hero-car img{transition:background-color .2s var(--ease),border-color .2s var(--ease),color .2s var(--ease),transform .3s var(--ease),opacity .2s var(--ease),filter .4s var(--ease)}
 @media (hover:hover) and (pointer:fine){
-  .btn:hover,.btn-ghost:hover{transform:translateY(-1px)}
-  .btn:active,.btn-ghost:active{transform:none}
+  .btn:active,.btn-ghost:active{transform:scale(.98)}
   .service:hover{border-color:var(--line2);background:var(--s1)}
   .service-main:hover{border-color:rgba(255,255,255,.24)}
   .shot img{transform:scale(1)}
@@ -272,7 +271,6 @@ address{font-style:normal;display:grid;gap:8px}
   .faq summary:hover{color:#fff}
   .faq summary:hover::after{border-color:var(--text)}
   .logo:hover{opacity:.85}
-  .hero-car:hover img{filter:brightness(1.08)}
   .form input:not([type=checkbox]):hover,.form select:hover,.form textarea:hover{border-color:var(--line2)}
   .tinter-view{cursor:default}
 }
