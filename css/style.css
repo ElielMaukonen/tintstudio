@@ -388,3 +388,5 @@ address{font-style:normal;display:grid;gap:8px}
 .pl details[open] .pl-x::after{transform:rotate(0)}
 .pl-info{margin:0 0 16px;padding:0 0 0 18px;color:var(--text2);font-size:.94rem;display:grid;gap:6px;max-width:64ch}
 @media (max-width:760px){.pl summary{grid-template-columns:minmax(0,1fr) auto 16px;row-gap:2px}.pl summary .pl-x{grid-column:3;grid-row:1 / span 2}}
+.quote .stars svg{width:16px;height:16px}
+.quote blockquote{color:var(--text)}
