@@ -297,3 +297,7 @@ address{font-style:normal;display:grid;gap:8px}
 /* Yläpalkin Varaa aika: sama punainen kuin heron napissa */
 .btn-red{background:#d91a27;color:#fff;box-shadow:0 0 0 1px rgba(255,46,59,.35),0 4px 16px -4px rgba(217,26,39,.6)}
 .btn-red:hover{background:#c41521}
+
+/* Logon STUDIO-sanan O on rengas (SVG logossa, väri tulee tekstin väristä) */
+.logo .ls{display:inline-flex;align-items:center}
+.logo .tire{width:.95em;height:.95em;flex:none}
