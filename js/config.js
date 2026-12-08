@@ -8,7 +8,7 @@ window.TINT = {
   osoite:   "Uutiskuja 1 A 26, 01770 Vantaa", // käyntiosoite (postiosoite: Koverrinpolku 6, 01650 Vantaa)
   puhelin:  "+358 44 737 7303",
   email:    "kasper.auramo@gmail.com",
-  aukiolo:  "Ma–Pe 9–17 · Ajanvarauksella", // TODO
+  aukiolo:  "Ma–Pe 9–17 · Ajanvarauksella",
   // Kalentio: yrityksen tunnus on osoitteen loppuosa, esim. kalentio.fi/tintstudio -> "tintstudio"
   kalentioTunnus: "tintstudio-automotive",
   // Palveluiden id:t Kalentiosta. Kun id on annettu, nappi avaa varauksen suoraan tällä palvelulla.
