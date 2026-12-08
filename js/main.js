@@ -137,8 +137,6 @@
   range.addEventListener('input', setTint);
   chips.forEach(function (c) { c.addEventListener('click', function () { range.value = c.dataset.i; setTint(); }); });
   setTint();
-  /* Etusivun sävymallisto avaa valitun sävyn valitsimessa */
-  $$('.swatch a').forEach(function (a) { a.addEventListener('click', function () { range.value = a.dataset.i; setTint(); }); });
 
   /* ---------- Kartta: ladataan vasta napin painalluksella (GDPR) ---------- */
   $('#mapLoad').addEventListener('click', function () {
