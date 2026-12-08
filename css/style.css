@@ -315,3 +315,15 @@ address{font-style:normal;display:grid;gap:8px}
 .about-img img{display:block;width:100%;height:auto}
 .about-img img{aspect-ratio:4/3;object-fit:cover;object-position:50% 35%}
 #tyot:has(.gallery:empty)~#meista{padding-top:32px}
+/* Hover-tilat: vain hiirelle, ei kosketusnäytöille */
+.divider span{transition:transform .2s var(--ease),background-color .2s var(--ease)}
+.divider{transition:background-color .2s var(--ease)}
+.fine a,.check a,.doc a{text-underline-offset:3px;transition:color .2s var(--ease),text-decoration-color .2s var(--ease)}
+.form .check{cursor:pointer}
+@media (hover:hover) and (pointer:fine){
+  .tinter-view:hover .divider span{transform:scale(1.12);background:#fff}
+  .tinter-view:hover .divider{background:#fff}
+  .fine a:hover,.check a:hover,.doc a:hover{color:var(--text);text-decoration-color:var(--text)}
+  .form .check:hover input:not(:checked){border-color:rgba(255,255,255,.5)}
+}
+@media (prefers-reduced-motion:reduce){.divider span{transition:none}}
