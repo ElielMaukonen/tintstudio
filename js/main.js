@@ -23,7 +23,6 @@
     a.href = 'https://kalentio.fi/' + encodeURIComponent(tunnus) + (palv[key] ? '?palvelu=' + encodeURIComponent(palv[key]) : '');
     a.target = '_blank'; a.rel = 'noopener';
   });
-  $$('.js-ig').forEach(function (a) { a.href = C.instagram || '#'; });
   $$('.js-tt').forEach(function (a) { a.href = C.tiktok || '#'; });
   $('#year').textContent = new Date().getFullYear();
   $('#formKey').value = C.lomakeAvain || '';

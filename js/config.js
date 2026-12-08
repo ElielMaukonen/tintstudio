@@ -14,8 +14,7 @@ window.TINT = {
   // Palveluiden id:t Kalentiosta. Kun id on annettu, nappi avaa varauksen suoraan tällä palvelulla.
   // Jätä tyhjäksi, niin asiakas valitsee palvelun itse.
   kalentioPalvelut: { takalasit: "", kokoAuto: "", pesu: "" },
-  instagram:"https://instagram.com/",  // TODO
-  tiktok:   "https://tiktok.com/",     // TODO
+  tiktok:   "https://www.tiktok.com/@tintstudio.fi",
   // Kartan sijainti (lat, lon) – OpenStreetMap
   kartta:   { lat: 60.2900, lon: 24.8572, zoom: 16 }, // Uutiskuja 1, Vantaa
   // Lomakkeen vastaanotto: luo ilmainen avain osoitteessa web3forms.com
