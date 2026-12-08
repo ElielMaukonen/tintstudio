@@ -87,6 +87,9 @@
 
   /* Ulkoa katsottuna kalvo peittää sisätilan: mitä pienempi VLT, sitä tummempi lasi */
   function tintOut(vlt) { return vlt >= 100 ? 0 : Math.min(0.97, 0.4 + (1 - vlt / 100) * 0.62); }
+  /* Puhelimella rajataan lähemmäs, jotta ikkunat erottuvat */
+  var tsvg = document.getElementById('tintSvg');
+  if (tsvg && matchMedia('(max-width:760px)').matches) tsvg.setAttribute('viewBox', '170 165 560 444');
   var svg = $('#tintSvg'), seg = $('.seg'), chips = $$('.seg button'), cur = 2;
   function setTint(i) {
     cur = i; var L = LEVELS[i];
@@ -118,8 +121,8 @@
     var v = +split.value;
     divider.style.left = v + '%';
     /* SVG skaalautuu laatikkoon (slice): muunnetaan näytön % SVG-koordinaateiksi */
-    var r = svg.getBoundingClientRect(), k = Math.max(r.width / 752, r.height / 596);
-    var x = 44 + (v / 100 * r.width - (r.width - 752 * k) / 2) / k;
+    var r = svg.getBoundingClientRect(), vb = svg.viewBox.baseVal, k = Math.max(r.width / vb.width, r.height / vb.height);
+    var x = vb.x + (v / 100 * r.width - (r.width - vb.width * k) / 2) / k;
     filmClip.setAttribute('x', x.toFixed(1));
   }
   split.addEventListener('input', setSplit);
