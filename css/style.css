@@ -259,3 +259,20 @@ address{font-style:normal;display:grid;gap:8px}
 @media (prefers-contrast:more){
   :root{--text2:#d0d1d5;--muted:#b0b1b6;--line:rgba(255,255,255,.28);--line2:rgba(255,255,255,.4)}
 }
+
+/* ---------- Mouseover (vain hiirelle, ei puhelimen kosketukselle) ---------- */
+.btn,.btn-ghost,.chips button,.soc,.nav a,.service,.shot img,.faq summary,.logo,.hero-car img{transition:background-color .2s var(--ease),border-color .2s var(--ease),color .2s var(--ease),transform .3s var(--ease),opacity .2s var(--ease),filter .4s var(--ease)}
+@media (hover:hover) and (pointer:fine){
+  .btn:hover,.btn-ghost:hover{transform:translateY(-1px)}
+  .btn:active,.btn-ghost:active{transform:none}
+  .service:hover{border-color:var(--line2);background:var(--s1)}
+  .service-main:hover{border-color:rgba(255,255,255,.24)}
+  .shot img{transform:scale(1)}
+  .shot:hover img{transform:scale(1.03)}
+  .faq summary:hover{color:#fff}
+  .faq summary:hover::after{border-color:var(--text)}
+  .logo:hover{opacity:.85}
+  .hero-car:hover img{filter:brightness(1.08)}
+  .form input:not([type=checkbox]):hover,.form select:hover,.form textarea:hover{border-color:var(--line2)}
+  .tinter-view{cursor:default}
+}
