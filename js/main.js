@@ -143,13 +143,13 @@
 
   /* ---------- Tummennustasot ----------
      vlt = valonläpäisy %, priv/heat/night = mittarit 0–100.
-     TODO: tarkista lakihuomiot (Traficom) ennen julkaisua. */
+     Lakihuomiot: Traficomin rakennemääräys, tuulilasi ja etusivuikkunat väh. 70 %, jälkiasennettu kalvo kielletty. */
   var LEVELS = [
     { vlt: 5,   name: 'Limo',          priv: 98, heat: 90, night: 25, desc: 'Todella tumma. Maksimaalinen yksityisyys ja kova look. Vain taka-alueelle.', law: 'Vain takaikkunoihin. Ei sallittu tuulilasiin eikä etusivuikkunoihin.' },
     { vlt: 20,  name: 'Tumma',         priv: 85, heat: 75, night: 45, desc: 'Selvästi tumma ja tyylikäs. Hyvä yksityisyys ja kuumuuden esto.',           law: 'Takaikkunat ja takasivuikkunat.' },
     { vlt: 35,  name: 'Keskitumma',    priv: 65, heat: 60, night: 65, desc: 'Tasapaino lookin ja näkyvyyden välillä. Suosituin valinta takalaseihin.',   law: 'Takaikkunat ja takasivuikkunat.' },
-    { vlt: 50,  name: 'Vaalea',        priv: 45, heat: 48, night: 80, desc: 'Hillitty sävy. Vähentää häikäisyä ja kuumuutta, ulkonäkö pysyy lähes vakiona.', law: 'Takaikkunat. Kysy etuikkunoiden vaatimuksista.' },
-    { vlt: 70,  name: 'Kirkas suoja',  priv: 20, heat: 35, night: 92, desc: 'Lähes näkymätön. Suodattaa UV-säteilyä ja lämpöä ilman että ulkonäkö muuttuu.', law: 'Voi olla sallittu myös etusivuikkunoihin. Kysy meiltä.' },
+    { vlt: 50,  name: 'Vaalea',        priv: 45, heat: 48, night: 80, desc: 'Hillitty sävy. Vähentää häikäisyä ja kuumuutta, ulkonäkö pysyy lähes vakiona.', law: 'Takaikkunat ja takasivuikkunat. Etuikkunoihin kalvo ei ole sallittu.' },
+    { vlt: 70,  name: 'Kirkas suoja',  priv: 20, heat: 35, night: 92, desc: 'Lähes näkymätön. Suodattaa UV-säteilyä ja lämpöä ilman että ulkonäkö muuttuu.', law: 'Takaikkunat ja takasivuikkunat. Tuulilasiin ja etusivuikkunoihin jälkiasennettu kalvo ei ole sallittu.' },
     { vlt: 100, name: 'Ei kalvoa',     priv: 0,  heat: 0,  night: 100, desc: 'Alkuperäinen lasi ilman kalvoa. Liu\'uta vasemmalle ja katso ero.',      law: '' }
   ];
   function tintOf(vlt) { return Math.min(0.96, 1 - vlt / 100); }
