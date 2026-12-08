@@ -13,49 +13,16 @@
     el.href = el.dataset.cfgHref === 'tel' ? 'tel:' + v.replace(/\s/g, '') : 'mailto:' + v;
   });
   /* ---------- Kalentio ----------
-     Varausnapit vierittävät sivun ajanvaraukseen ja avaavat sen oikealla palvelulla.
-     data-palvelu valitsee palvelun valmiiksi (?palvelu=<id>). */
+     Kaikki "Varaa aika" -napit (.js-book) avaavat Kalention varaussivun uuteen välilehteen.
+     data-palvelu="avain" valitsee palvelun valmiiksi (?palvelu=<id>, id:t configissa). */
   var palv = C.kalentioPalvelut || {};
   var tunnus = (C.kalentioTunnus && C.kalentioTunnus !== 'TODO') ? C.kalentioTunnus : '';
-  var KALENTIO = 'https://kalentio.fi';
-  function kalentioUrl(key, embed) {
-    var q = [];
-    if (palv[key]) q.push('palvelu=' + encodeURIComponent(palv[key]));
-    if (embed) q.push('upotus=1');
-    return KALENTIO + '/' + encodeURIComponent(tunnus) + (q.length ? '?' + q.join('&') : '');
-  }
-  var booking = $('#booking'), frame = null;
-  function loadBooking(key) {
-    if (!tunnus) return;
-    if (!frame) {
-      frame = document.createElement('iframe');
-      frame.title = 'Tint Studion ajanvaraus (Kalentio)';
-      booking.replaceChildren(frame);
-    }
-    frame.src = kalentioUrl(key, true);
-  }
-  if (!tunnus) {
-    booking.classList.add('empty');
-    booking.textContent = 'Ajanvaraus avautuu pian. Ota sillä välin yhteyttä puhelimella tai lomakkeella.';
-  } else {
-    $('#bookingLoad').addEventListener('click', function () { loadBooking(''); });
-  }
-  /* Kalentio kertoo upotuksen korkeuden, jotta kehys on aina sisällön kokoinen */
-  window.addEventListener('message', function (e) {
-    if (e.origin !== KALENTIO || !frame || !e.data || e.data.type !== 'kalentio:height') return;
-    var h = Math.max(400, Math.min(4000, +e.data.height || 0));
-    frame.style.height = h + 'px';
-  });
   $$('.js-book').forEach(function (a) {
-    a.href = tunnus ? kalentioUrl(a.dataset.palvelu, false) : '#varaa';
-    if (!tunnus) return;
-    a.addEventListener('click', function (e) {
-      e.preventDefault();
-      loadBooking(a.dataset.palvelu || '');
-      $('#varaa').scrollIntoView({ behavior: reduce ? 'auto' : 'smooth' });
-    });
+    if (!tunnus) { a.href = '#yhteys'; a.removeAttribute('target'); return; }
+    var key = a.dataset.palvelu;
+    a.href = 'https://kalentio.fi/' + encodeURIComponent(tunnus) + (palv[key] ? '?palvelu=' + encodeURIComponent(palv[key]) : '');
+    a.target = '_blank'; a.rel = 'noopener';
   });
-  $$('.js-book-link').forEach(function (a) { a.href = tunnus ? kalentioUrl('', false) : '#yhteys'; });
   $$('.js-ig').forEach(function (a) { a.href = C.instagram || '#'; });
   $$('.js-tt').forEach(function (a) { a.href = C.tiktok || '#'; });
   $('#year').textContent = new Date().getFullYear();
