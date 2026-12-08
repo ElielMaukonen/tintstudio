@@ -285,3 +285,12 @@ address{font-style:normal;display:grid;gap:8px}
 }
 @media (max-width:960px){.faq-grid{grid-template-columns:1fr;gap:32px}.faq-intro{position:static}}
 @media (max-width:760px){.faq summary{min-height:72px;gap:14px;padding:10px 16px 10px 10px}.faq-sw{width:52px;height:52px}.faq p{padding:0 16px 20px}}
+
+/* ---------- Heron Varaa aika: sivun tärkein nappi, brändin punainen ----------
+   #d91a27 + valkoinen teksti = 5,1:1 kontrasti */
+.btn-hero{min-height:60px;padding:0 32px;font-size:1.125rem;font-weight:600;background:#d91a27;color:#fff;box-shadow:0 8px 24px -8px rgba(217,26,39,.55)}
+.btn-hero span{transition:transform .2s var(--ease)}
+.btn-hero:hover{background:#c41521}
+@media (hover:hover) and (pointer:fine){.btn-hero:hover span{transform:translateX(3px)}}
+.hero .btn-ghost{min-height:60px;padding:0 28px}
+@media (max-width:760px){.btn-hero,.hero .btn-ghost{flex:1 1 100%}}
