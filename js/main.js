@@ -144,16 +144,6 @@
   window.addEventListener('resize', setSplit);
   setSplit();
 
-  /* ---------- Kartta: ladataan vasta napin painalluksella (GDPR) ---------- */
-  $('#mapLoad').addEventListener('click', function () {
-    var m = C.kartta || { lat: 60.17, lon: 24.94 }, d = 0.006;
-    var bbox = [m.lon - d * 2, m.lat - d, m.lon + d * 2, m.lat + d].join(',');
-    var f = document.createElement('iframe');
-    f.src = 'https://www.openstreetmap.org/export/embed.html?bbox=' + bbox + '&layer=mapnik&marker=' + m.lat + ',' + m.lon;
-    f.title = 'Tint Studion sijainti kartalla';
-    f.loading = 'lazy';
-    $('#map').replaceChildren(f);
-  });
 
   /* ---------- Yhteydenottolomake (Web3Forms) ---------- */
   var form = $('#contactForm'), msg = $('#formMsg');
