@@ -86,13 +86,14 @@
   /* Kalvon peittävyys kuvassa: 5 % ≈ lähes musta, 70 % = kevyt sävy */
   function tintOf(vlt) { return vlt >= 100 ? 0 : Math.min(0.94, 0.12 + (1 - vlt / 100) * 0.86); }
 
-  var range = $('#tintRange'), svg = $('#tintSvg'), chips = $$('.chips button');
-  function setTint() {
-    var i = +range.value, L = LEVELS[i];
+  var svg = $('#tintSvg'), seg = $('.seg'), chips = $$('.seg button'), cur = 2;
+  function setTint(i) {
+    cur = i; var L = LEVELS[i];
     svg.style.setProperty('--tint', tintOf(L.vlt).toFixed(2));
-    $('#vltNum').textContent = L.vlt;
-    range.setAttribute('aria-valuetext', L.vlt === 100 ? 'Ei kalvoa' : L.vlt + ' prosenttia, ' + L.name);
+    seg.style.setProperty('--i', i);
+    $('#vltNum').textContent = L.vlt === 100 ? '100' : L.vlt;
     $('#vltName').textContent = L.name;
+    $('#tagFilm').textContent = L.vlt === 100 ? 'Ei kalvoa' : 'Kalvo ' + L.vlt + ' %';
     $('#tintDesc').textContent = L.desc;
     $('#tintLaw').textContent = L.law;
     $('#tintLaw').hidden = !L.law;
@@ -101,9 +102,28 @@
     $('#mNight').style.width = L.night + '%';
     chips.forEach(function (c) { var on = +c.dataset.i === i; c.classList.toggle('on', on); c.setAttribute('aria-pressed', on); });
   }
-  range.addEventListener('input', setTint);
-  chips.forEach(function (c) { c.addEventListener('click', function () { range.value = c.dataset.i; setTint(); }); });
-  setTint();
+  chips.forEach(function (c) { c.addEventListener('click', function () { setTint(+c.dataset.i); }); });
+  /* Nuolinäppäimet vaihtavat sävyä, kun jokin sävynappi on valittuna */
+  seg.addEventListener('keydown', function (e) {
+    var d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
+    if (!d) return; e.preventDefault();
+    var n = Math.max(0, Math.min(LEVELS.length - 1, cur + d)); setTint(n); chips[n].focus();
+  });
+  setTint(2);
+
+  /* Vertailun jakaja: vasemmalla lasi ilman kalvoa, oikealla kalvo */
+  var split = $('#split'), divider = $('#divider'), filmClip = $('#filmClip');
+  function setSplit() {
+    var v = +split.value;
+    divider.style.left = v + '%';
+    /* SVG skaalautuu laatikkoon (meet): muunnetaan näytön % SVG-koordinaateiksi */
+    var r = svg.getBoundingClientRect(), k = Math.min(r.width / 780, r.height / 440);
+    var x = 30 + (v / 100 * r.width - (r.width - 780 * k) / 2) / k;
+    filmClip.setAttribute('x', x.toFixed(1));
+  }
+  split.addEventListener('input', setSplit);
+  window.addEventListener('resize', setSplit);
+  setSplit();
 
   /* ---------- Kartta: ladataan vasta napin painalluksella (GDPR) ---------- */
   $('#mapLoad').addEventListener('click', function () {
