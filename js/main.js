@@ -173,3 +173,33 @@
       });
   });
 })();
+
+/* UKK: isolla näytöllä vastaus näytetään oikean puolen paneelissa */
+(function () {
+  var sec = document.getElementById('ukk'), list = document.getElementById('faq'), panel = document.getElementById('faqPanel');
+  if (!sec || !list || !panel) return;
+  var items = [].slice.call(list.querySelectorAll('details')), mq = matchMedia('(min-width:961px)'), cur = 0;
+  function show(i, anim) {
+    cur = i;
+    items.forEach(function (d, j) { d.classList.toggle('cur', j === i); d.querySelector('summary').setAttribute('aria-selected', j === i); });
+    var fill = function () {
+      document.getElementById('faqN').textContent = (i + 1) + ' / ' + items.length;
+      document.getElementById('faqH').textContent = items[i].querySelector('.faq-q').textContent;
+      document.getElementById('faqA').textContent = items[i].querySelector('p').textContent;
+      panel.classList.remove('swap');
+    };
+    if (anim) { panel.classList.add('swap'); setTimeout(fill, 180); } else fill();
+  }
+  items.forEach(function (d, i) {
+    d.querySelector('summary').addEventListener('click', function (e) {
+      if (!mq.matches) return;
+      e.preventDefault(); if (i !== cur) show(i, true);
+    });
+  });
+  function mode() {
+    var on = mq.matches; sec.classList.toggle('tabs', on); panel.hidden = !on;
+    if (on) { items.forEach(function (d) { d.open = false; }); show(cur, false); }
+  }
+  mq.addEventListener ? mq.addEventListener('change', mode) : mq.addListener(mode);
+  mode();
+})();

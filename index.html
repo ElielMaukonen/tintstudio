@@ -19,7 +19,7 @@
   <meta property="og:locale" content="fi_FI">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="preload" href="fonts/exo2-900i.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="css/style.css?v=20261208z">
+  <link rel="stylesheet" href="css/style.css?v=20261209a">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -214,13 +214,8 @@
           <h2>Usein kysyttyä</h2>
           <p class="sub">Puuttuuko sinun kysymyksesi?</p>
           <a class="btn btn-ghost" href="#yhteys">Kysy meiltä</a>
-          <!-- Kuva: sama M2 kuin sävynäytössä, oikea puoli 20 %:n kalvolla -->
-          <figure class="faq-fig">
-            <img src="assets/ukk-kalvo-840.webp" width="840" height="630" alt="BMW:n sivuikkunat: vasemmalla ilman kalvoa, oikealla tummennettuna" loading="lazy">
-            <span class="tag tag-l">Ilman kalvoa</span><span class="tag tag-r">Kalvo 20 %</span>
-          </figure>
         </header>
-        <div class="faq">
+        <div class="faq" id="faq">
           <details>
             <summary><span class="faq-q">Mitä tummennus maksaa?</span></summary>
             <p>Hinta riippuu automallista ja siitä, montako ikkunaa tummennetaan. Alkuhinnat löytyvät hinnastosta. Jos auto on harvinaisempi, pyydä tarjous lomakkeella, niin saat hinnan ennen kuin sitoudut mihinkään.</p>
@@ -241,6 +236,12 @@
             <summary><span class="faq-q">Miten tummennettuja ikkunoita pestään?</span></summary>
             <p>Pehmeällä liinalla ja miedolla pesuaineella. Jätä ammoniakkia sisältävät lasinpesuaineet ja hankaavat sienet kaappiin, koska ne voivat vahingoittaa kalvoa. Tai tuo auto meille pesuun, niin hoidetaan sekin.</p>
           </details>
+        </div>
+        <!-- Isolla näytöllä vastaus näytetään tässä paneelissa (js/main.js) -->
+        <div class="faq-panel" id="faqPanel" role="tabpanel" aria-live="polite" hidden>
+          <p class="faq-n" id="faqN"></p>
+          <h3 id="faqH"></h3>
+          <p class="faq-a" id="faqA"></p>
         </div>
       </div>
     </section>
@@ -319,7 +320,7 @@
 
   <a class="sticky-book btn js-book" href="https://kalentio.fi/tintstudio-automotive" target="_blank" rel="noopener">Varaa aika</a>
 
-  <script src="js/config.js?v=20261208z"></script>
-  <script src="js/main.js?v=20261208z"></script>
+  <script src="js/config.js?v=20261209a"></script>
+  <script src="js/main.js?v=20261209a"></script>
 </body>
 </html>

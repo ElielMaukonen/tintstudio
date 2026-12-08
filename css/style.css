@@ -227,10 +227,6 @@ address{font-style:normal;display:grid;gap:8px}
 .faq-intro{position:sticky;top:112px}
 .faq-intro h2{font-size:clamp(2rem,3.4vw,2.75rem);margin:0 0 12px}
 .faq-intro .sub{margin:0 0 24px;max-width:32ch}
-.faq-fig{position:relative;margin:40px 0 0;border-radius:var(--r-panel);overflow:hidden;border:1px solid var(--line)}
-.faq-fig img{display:block;width:100%;height:auto}
-.faq-fig .tag{top:14px;font-size:.75rem}
-.faq-fig .tag-l{left:16px}.faq-fig .tag-r{right:16px}
 /* Kysymykset kortteina; auki oleva kortti nousee esiin */
 .faq{display:grid;gap:8px;interpolate-size:allow-keywords}
 .faq details{background:#0d0e10;border:1px solid var(--line);border-radius:14px;transition:border-color .25s var(--ease),background-color .25s var(--ease)}
@@ -244,9 +240,8 @@ address{font-style:normal;display:grid;gap:8px}
 .faq details[open]::details-content{block-size:auto}
 .faq p{margin:0;padding:0 80px 24px 24px;color:var(--text2);max-width:64ch}
 @media (hover:hover) and (pointer:fine){.faq details:not([open]):hover{border-color:var(--line2);background:var(--s1)}.faq details:not([open]):hover summary::after{border-color:rgba(255,255,255,.4)}}
-@media (max-width:960px){.faq-grid{grid-template-columns:1fr;gap:32px}.faq-intro{position:static}.faq-fig{max-width:520px}}
-@media (max-width:760px){.faq summary{min-height:64px;padding:12px 12px 12px 20px;font-size:1.06rem}.faq p{padding:0 20px 20px}.faq-fig{display:none}}
-
+@media (max-width:960px){.faq-grid{grid-template-columns:1fr;gap:32px}.faq-intro{position:static}}
+@media (max-width:760px){.faq summary{min-height:64px;padding:12px 12px 12px 20px;font-size:1.06rem}.faq p{padding:0 20px 20px}}
 /* ---------- Heron Varaa aika: sivun tärkein nappi, brändin punainen ----------
    #a3141f (sama sävy kuin herokuvan punainen taustavalo) + valkoinen teksti = 8,2:1 kontrasti */
 .btn-hero{min-height:60px;padding:0 32px;font-size:1.125rem;font-weight:600;background:#a3141f;color:#fff}
@@ -332,3 +327,24 @@ address{font-style:normal;display:grid;gap:8px}
   .form .check:hover input:not(:checked){border-color:rgba(255,255,255,.5)}
 }
 @media (prefers-reduced-motion:reduce){.divider span{transition:none}}
+/* UKK isolla näytöllä: kysymyslista vasemmalla, vastaus paneelissa oikealla */
+.faq-panel{display:none}
+@media (min-width:961px){
+  #ukk.tabs .faq-grid{grid-template-columns:minmax(0,5fr) minmax(0,7fr);grid-template-rows:auto 1fr;column-gap:56px;row-gap:32px}
+  #ukk.tabs .faq-intro{position:static;grid-column:1}
+  #ukk.tabs .faq{grid-column:1;gap:4px}
+  #ukk.tabs .faq details{background:none;border-color:transparent}
+  #ukk.tabs .faq details::details-content{display:none}
+  #ukk.tabs .faq summary{min-height:56px;padding:8px 8px 8px 20px;font-size:1.06rem;color:var(--text2);transition:color .2s var(--ease),background-color .2s var(--ease)}
+  #ukk.tabs .faq summary::after{width:32px;height:32px;border:0;background:linear-gradient(currentColor,currentColor) center/12px 1.5px no-repeat,linear-gradient(currentColor,currentColor) center/1.5px 12px no-repeat;transform:rotate(-45deg) scale(.0001);opacity:0}
+  #ukk.tabs .faq details.cur summary{background:var(--s2);color:var(--text);box-shadow:inset 0 0 0 1px var(--line2)}
+  #ukk.tabs .faq details.cur summary::after{opacity:1;transform:none;background:linear-gradient(currentColor,currentColor) center/12px 1.5px no-repeat;-webkit-mask:none}
+  #ukk.tabs .faq-panel{display:flex;flex-direction:column;grid-column:2;grid-row:1 / span 2;align-self:stretch;min-height:420px;padding:48px;border:1px solid var(--line);border-radius:var(--r-panel);background:linear-gradient(180deg,var(--s2),#0d0e10)}
+  .faq-n{margin:0 0 auto;font:.85rem/1 var(--wide);letter-spacing:.08em;color:var(--muted);font-variant-numeric:tabular-nums}
+  .faq-panel h3{margin:48px 0 16px;font-size:clamp(1.5rem,2.2vw,2rem);line-height:1.2;font-weight:500;max-width:22ch}
+  .faq-a{margin:0;color:var(--text2);font-size:1.06rem;line-height:1.7;max-width:56ch}
+  .faq-panel.swap h3,.faq-panel.swap .faq-a,.faq-panel.swap .faq-n{opacity:0;transform:translateY(6px)}
+  .faq-panel h3,.faq-a,.faq-n{transition:opacity .25s var(--ease),transform .25s var(--ease)}
+  @media (hover:hover){#ukk.tabs .faq details:not(.cur) summary:hover{color:var(--text);background:var(--s1)}}
+}
+@media (prefers-reduced-motion:reduce){.faq-panel h3,.faq-a,.faq-n{transition:none}}
