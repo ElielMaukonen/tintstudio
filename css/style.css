@@ -348,3 +348,19 @@ address{font-style:normal;display:grid;gap:8px}
   @media (hover:hover){#ukk.tabs .faq details:not(.cur) summary:hover{color:var(--text);background:var(--s1)}}
 }
 @media (prefers-reduced-motion:reduce){.faq-panel h3,.faq-a,.faq-n{transition:none}}
+/* Hinnat */
+.service .price{line-height:2}
+.service .price b{font:600 1.25rem var(--head);margin-right:6px;font-variant-numeric:tabular-nums}
+.service .dur{margin:0;color:var(--muted);font-size:.88rem}
+.nr{display:inline-block;margin-left:4px;padding:2px 8px;border:1px solid var(--line2);border-radius:6px;color:var(--text2);font-size:.75rem;line-height:1.4;white-space:nowrap;vertical-align:1px}
+.pricelist{margin-top:56px}
+.pricelist h3{font-size:1.25rem;margin:0 0 16px}
+.pl{list-style:none;margin:0 0 16px;padding:0;border-top:1px solid var(--line)}
+.pl li{display:grid;grid-template-columns:minmax(0,1fr) 140px 160px;gap:16px;align-items:center;min-height:56px;padding:12px 0;border-bottom:1px solid var(--line)}
+.pl-d{color:var(--muted);font-size:.94rem}
+.pl-p{text-align:right;font-variant-numeric:tabular-nums;font-weight:500}
+.pl .pl-head{min-height:40px;padding:8px 0;color:var(--muted)}
+.pl .pl-head span{font-size:.82rem;color:var(--muted)}
+.pl .pl-head .pl-p{font-weight:400}
+@media (hover:hover) and (pointer:fine){.pl li:not(.pl-head){transition:background-color .2s var(--ease)}.pl li:not(.pl-head):hover{background:linear-gradient(90deg,transparent,rgba(255,255,255,.03) 20%,rgba(255,255,255,.03) 80%,transparent)}}
+@media (max-width:760px){.pl li{grid-template-columns:minmax(0,1fr) auto;row-gap:2px}.pl-d{grid-column:1;grid-row:2;font-size:.85rem}.pl-p{grid-column:2;grid-row:1 / span 2}.pl .pl-head{display:none}}
