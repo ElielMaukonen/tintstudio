@@ -19,5 +19,5 @@ window.TINT = {
   // Kartan sijainti (lat, lon) – OpenStreetMap
   kartta:   { lat: 60.1699, lon: 24.9384, zoom: 15 },
   // Lomakkeen vastaanotto: luo ilmainen avain osoitteessa web3forms.com
-  lomakeAvain: "TODO_WEB3FORMS_ACCESS_KEY"
+  lomakeAvain: "7d2a84cb-7ed3-4b8b-b4f0-fc58a5dd0afc"
 };
