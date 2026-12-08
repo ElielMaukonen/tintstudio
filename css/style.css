@@ -60,7 +60,12 @@ p{margin:0}
 
 /* ---------- Hero ---------- */
 .hero{padding:120px 0 112px}
-.hero-grid{display:block}
+.hero-grid{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:64px;align-items:center}
+.swatch{display:grid;grid-template-columns:repeat(5,1fr);gap:4px;padding:4px;height:min(520px,62vh);border-radius:var(--r-panel);background:#0e0e10;border:1px solid var(--line)}
+.swatch a{position:relative;border-radius:10px;overflow:hidden;background:linear-gradient(180deg,#c9d3dc 0%,#aebac5 48%,#6c7178 49%,#4a4d52 100%);text-decoration:none;transition:transform .2s var(--ease)}
+.swatch a::after{content:"";position:absolute;inset:0;background:#07080a;opacity:var(--tint)}
+.swatch a:hover{transform:translateY(-4px)}
+.swatch span{position:absolute;left:0;right:0;bottom:16px;z-index:1;text-align:center;font:.8rem var(--wide);color:var(--text)}
 .eyebrow{color:var(--text2);font-size:.94rem;margin-bottom:20px}
 .hero h1{font-size:clamp(2.75rem,6vw,5rem);max-width:14ch}
 .lead{color:var(--text2);font-size:1.12rem;margin-top:24px;max-width:44ch}
@@ -226,6 +231,7 @@ address{font-style:normal;display:grid;gap:8px}
 /* ---------- Mobiili ---------- */
 @media (max-width:960px){
   .hero-grid,.tinter,.contact,.about{grid-template-columns:1fr}
+  .swatch{height:220px}
   .hero{padding:64px 0 72px}
   .hero h1{max-width:none}
   .services,.quotes,.gallery{grid-template-columns:1fr}
