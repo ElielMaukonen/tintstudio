@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Tint Studio – Autojen ikkunoiden tummennus | tintstudio.fi</title>
+  <meta name="description" content="Autojen ikkunoiden tummennus ja pesu. Kokeile eri tummennusprosentteja ja varaa aika netistä. Tint Studio, tintstudio.fi.">
+  <meta name="theme-color" content="#0a0a0b">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="canonical" href="https://tintstudio.fi/">
+  <meta property="og:title" content="Tint Studio – Autojen ikkunoiden tummennus">
+  <meta property="og:description" content="Kokeile miltä eri tummennukset näyttävät ja varaa aika.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://tintstudio.fi/">
+  <!-- TODO: og:image kun kuvat ovat valmiina -->
+  <link rel="preload" href="fonts/exo2-900i.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "AutoRepair",
+    "name": "Tint Studio",
+    "url": "https://tintstudio.fi/",
+    "telephone": "+358400000000",
+    "email": "info@tintstudio.fi",
+    "address": { "@type": "PostalAddress", "streetAddress": "Esimerkkikatu 1", "postalCode": "00100", "addressLocality": "Helsinki", "addressCountry": "FI" },
+    "description": "Autojen ikkunoiden tummennus ja pesu."
+  }
+  </script>
+</head>
+<body class="loading">
+  <a class="skip" href="#main">Siirry sisältöön</a>
+
+  <!-- Intro: logo tummuu kirjain kerrallaan -->
+  <div class="intro" id="intro" aria-hidden="true">
+    <div class="logo logo-xl"><span class="lt"><i>T</i><i>I</i><i>N</i><i>T</i></span><span class="ls">STUDIO</span></div>
+  </div>
+
+  <div class="progress" id="progress" aria-hidden="true"></div>
+  <div class="spot" id="spot" aria-hidden="true"></div>
+
+  <!-- ============ YLÄPALKKI ============ -->
+  <header class="site-header" id="top">
+    <div class="wrap bar">
+      <a href="#top" class="logo logo-sm" aria-label="Tint Studio, etusivu"><span class="lt"><i>T</i><i>I</i><i>N</i><i>T</i></span><span class="ls">STUDIO</span></a>
+      <nav class="nav" id="nav" aria-label="Päävalikko">
+        <a href="#tummennus">Tummennus</a>
+        <a href="#palvelut">Hinnasto</a>
+        <a href="#varaa">Varaa</a>
+        <a href="#tyot">Työt</a>
+        <a href="#meista">Meistä</a>
+        <a href="#ukk">UKK</a>
+        <a href="#yhteys">Yhteys</a>
+      </nav>
+      <a class="btn btn-sm js-book magnet" href="#"><span>Varaa aika</span></a>
+      <button class="burger" id="burger" aria-label="Avaa valikko" aria-expanded="false" aria-controls="nav"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <div class="speed" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      <div class="hero-bgword" aria-hidden="true">TINT</div>
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow h-in" style="--d:.1s"><span class="dot"></span>Ikkunatummennukset · Helsinki</p>
+          <h1 class="h-title">
+            <span class="line"><span class="h-in" style="--d:.2s">Lasit</span></span>
+            <span class="line"><span class="h-in fade-word" style="--d:.35s">tummaksi</span></span>
+            <span class="line"><span class="h-in red" style="--d:.5s">Jälki puhtaaksi</span></span>
+          </h1>
+          <p class="lead h-in" style="--d:.65s">Laadukkaat kalvot, siisti asennus ja auto, joka näyttää siltä miltä sen kuuluu. Kokeile alta mikä tummennus on sinun.</p>
+          <div class="cta h-in" style="--d:.8s">
+            <a class="btn js-book magnet" data-palvelu="takalasit" href="#"><span>Varaa tummennus</span><b aria-hidden="true">→</b></a>
+            <a class="btn btn-ghost magnet" href="#tummennus"><span>Kokeile tummennusta</span></a>
+          </div>
+        </div>
+
+        <div class="hero-car h-in" style="--d:.4s">
+          <svg viewBox="0 0 800 380" aria-hidden="true">
+            <use href="#car"/>
+          </svg>
+          <div class="hero-badge"><b class="count" data-to="5">5</b><small>%</small><span>Limo</span></div>
+        </div>
+      </div>
+      <a class="scroll-cue" href="#tummennus" aria-label="Vieritä alas"><span></span></a>
+    </section>
+
+    <!-- ============ JUOKSEVA NAUHA ============ -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>5 %</span><em>/</em><span>UV-suoja 99 %</span><em>/</em><span>20 %</span><em>/</em><span>Lämmönesto</span><em>/</em><span>35 %</span><em>/</em><span>Yksityisyys</span><em>/</em><span>50 %</span><em>/</em><span>Siisti jälki</span><em>/</em><span>70 %</span><em>/</em>
+        <span>5 %</span><em>/</em><span>UV-suoja 99 %</span><em>/</em><span>20 %</span><em>/</em><span>Lämmönesto</span><em>/</em><span>35 %</span><em>/</em><span>Yksityisyys</span><em>/</em><span>50 %</span><em>/</em><span>Siisti jälki</span><em>/</em><span>70 %</span><em>/</em>
+      </div>
+    </div>
+
+    <!-- ============ LUVUT ============ -->
+    <section class="stats wrap">
+      <div class="stat reveal"><b class="count" data-to="500">0</b><span>+</span><p>Autoa tummennettu <!-- TODO --></p></div>
+      <div class="stat reveal" style="--d:.1s"><b class="count" data-to="99">0</b><span>%</span><p>UV-säteilystä pois</p></div>
+      <div class="stat reveal" style="--d:.2s"><b class="count" data-to="5">0</b><span>v</span><p>Takuu kalvolle <!-- TODO --></p></div>
+      <div class="stat reveal" style="--d:.3s"><b class="count" data-to="3">0</b><span>h</span><p>Tyypillinen asennus <!-- TODO --></p></div>
+    </section>
+
+    <!-- ============ TUMMENNUSVALITSIN ============ -->
+    <section class="section" id="tummennus">
+      <div class="bgword" aria-hidden="true">SHADE</div>
+      <div class="wrap">
+        <header class="sec-head reveal">
+          <p class="eyebrow"><span class="num">01</span>Tummennusvalitsin</p>
+          <h2>Valitse <span class="red">oma sävy</span></h2>
+          <p class="sub">Liu'uta ja katso miltä auto näyttää. Luku kertoo, kuinka paljon valoa kalvo päästää läpi: mitä pienempi luku, sitä tummempi lasi.</p>
+        </header>
+
+        <div class="tinter reveal">
+          <div class="tinter-view">
+            <svg id="carSvg" viewBox="0 0 800 380" role="img" aria-label="Auton sivuikkunat, joiden tummennus muuttuu liukusäätimellä">
+              <defs>
+                <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd9a0"/><stop offset=".55" stop-color="#ff7b5c"/><stop offset="1" stop-color="#5a2a6a"/></linearGradient>
+                <linearGradient id="body" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a3d44"/><stop offset=".5" stop-color="#1c1e23"/><stop offset="1" stop-color="#0d0e11"/></linearGradient>
+                <linearGradient id="glare" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".35"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+                <clipPath id="winClip">
+                  <path d="M190 150 L270 70 Q276 64 285 64 H430 V150 Z"/>
+                  <path d="M448 64 H540 Q552 64 562 72 L640 150 H448 Z"/>
+                </clipPath>
+                <g id="car">
+                  <ellipse cx="400" cy="312" rx="360" ry="14" fill="#000" opacity=".6"/>
+                  <path d="M40 270 Q40 220 90 205 L170 185 L255 85 Q275 55 310 55 H535 Q575 55 600 90 L650 160 L725 178 Q765 188 765 230 V270 Z" fill="url(#body)"/>
+                  <path d="M60 222 L740 222" stroke="#ff2e3b" stroke-width="3" opacity=".9"/>
+                  <path d="M40 270 H765 V285 Q765 300 750 300 H55 Q40 300 40 285 Z" fill="#08090b"/>
+                  <g clip-path="url(#winClip)">
+                    <rect x="150" y="40" width="540" height="140" fill="url(#sky)"/>
+                    <circle cx="520" cy="128" r="36" fill="#fff3d0"/>
+                    <path d="M150 150 Q250 100 340 140 T520 130 T700 150 V190 H150 Z" fill="#3a2a4f"/>
+                    <path d="M150 165 Q260 135 360 160 T560 155 T700 170 V190 H150 Z" fill="#241a35"/>
+                    <rect class="tint-layer" x="150" y="40" width="540" height="140" fill="#040405" opacity=".9"/>
+                    <rect class="sweep" x="0" y="40" width="120" height="140" fill="url(#glare)" transform="skewX(-20)"/>
+                  </g>
+                  <path d="M190 150 L270 70 Q276 64 285 64 H430 V150 Z M448 64 H540 Q552 64 562 72 L640 150 H448 Z" fill="none" stroke="#08090b" stroke-width="6"/>
+                  <rect x="430" y="64" width="18" height="86" fill="#15171b"/>
+                  <rect x="470" y="172" width="46" height="7" rx="3.5" fill="#5b5f68"/>
+                  <path d="M720 196 h30 v14 h-34 Z" fill="#ff2e3b"/>
+                  <path d="M50 205 h24 l-6 16 h-22 Z" fill="#fff" opacity=".85"/>
+                  <path d="M255 270 a58 58 0 0 1 116 0 Z" fill="#08090b"/>
+                  <path d="M520 270 a58 58 0 0 1 116 0 Z" fill="#08090b"/>
+                  <g class="wheel" style="transform-origin:313px 272px"><circle cx="313" cy="272" r="46" fill="#121316"/><circle cx="313" cy="272" r="30" fill="none" stroke="#6b6f78" stroke-width="3"/><path d="M313 244 V300 M285 272 H341 M293 252 L333 292 M333 252 L293 292" stroke="#3a3d44" stroke-width="5"/><circle cx="313" cy="272" r="8" fill="#ff2e3b"/></g>
+                  <g class="wheel" style="transform-origin:578px 272px"><circle cx="578" cy="272" r="46" fill="#121316"/><circle cx="578" cy="272" r="30" fill="none" stroke="#6b6f78" stroke-width="3"/><path d="M578 244 V300 M550 272 H606 M558 252 L598 292 M598 252 L558 292" stroke="#3a3d44" stroke-width="5"/><circle cx="578" cy="272" r="8" fill="#ff2e3b"/></g>
+                </g>
+              </defs>
+              <use href="#car" id="tinterCar"/>
+            </svg>
+            <div class="readout" aria-live="polite">
+              <span class="readout-num"><span id="vltNum">35</span><small>%</small></span>
+              <span class="readout-label" id="vltName">Keskitumma</span>
+            </div>
+            <div class="scan" aria-hidden="true"></div>
+          </div>
+
+          <div class="tinter-ctrl">
+            <div class="chips" role="group" aria-label="Valitse tummennus">
+              <button type="button" data-i="0">5 %</button><button type="button" data-i="1">20 %</button><button type="button" data-i="2">35 %</button><button type="button" data-i="3">50 %</button><button type="button" data-i="4">70 %</button><button type="button" data-i="5">Ei</button>
+            </div>
+            <label for="tintRange" class="sr">Tummennuksen valonläpäisy</label>
+            <input type="range" id="tintRange" min="0" max="5" step="1" value="2">
+            <div class="meters">
+              <div><span>Yksityisyys</span><i><b id="mPriv"></b></i></div>
+              <div><span>Lämmönesto</span><i><b id="mHeat"></b></i></div>
+              <div><span>Näkyvyys yöllä</span><i><b id="mNight"></b></i></div>
+            </div>
+            <p class="tint-desc" id="tintDesc"></p>
+            <p class="tint-law" id="tintLaw"></p>
+            <a class="btn js-book magnet" href="#"><span>Varaa tämä tummennus</span><b aria-hidden="true">→</b></a>
+          </div>
+        </div>
+        <p class="fine reveal">Kuva on havainnollistava. Todellinen lopputulos riippuu auton lasista, valosta ja kalvosta. <!-- TODO: tarkista lakiviittaukset Traficomilta --></p>
+      </div>
+    </section>
+
+    <!-- ============ PALVELUT & HINNAT ============ -->
+    <section class="section alt" id="palvelut">
+      <div class="bgword" aria-hidden="true">PRICE</div>
+      <div class="wrap">
+        <header class="sec-head reveal">
+          <p class="eyebrow"><span class="num">02</span>Palvelut & hinnat</p>
+          <h2>Valitse <span class="red">paketti</span></h2>
+          <p class="sub">Alkuhinnat. Tarkka hinta riippuu automallista. <!-- TODO: oikeat palvelut ja hinnat --></p>
+        </header>
+        <div class="cards">
+          <article class="card tilt reveal">
+            <span class="card-num">01</span>
+            <h3>Takalasit</h3>
+            <p>Takaikkuna ja takasivuikkunat. Suosituin tapa aloittaa.</p>
+            <p class="price"><small>alk.</small> <b>TODO</b> €</p>
+            <ul><li>Laadukas kalvo</li><li>Siisti asennus</li><li>Takuu</li></ul>
+            <a class="btn btn-ghost js-book" data-palvelu="takalasit" href="#"><span>Varaa</span></a>
+          </article>
+          <article class="card card-feat tilt reveal" style="--d:.1s">
+            <span class="badge">Suosituin</span>
+            <span class="card-num">02</span>
+            <h3>Koko auto</h3>
+            <p>Kaikki sallitut ikkunat samalla käynnillä. Paras lopputulos.</p>
+            <p class="price"><small>alk.</small> <b>TODO</b> €</p>
+            <ul><li>Laadukas kalvo</li><li>Siisti asennus</li><li>Takuu</li><li>Pesu kaupan päälle? TODO</li></ul>
+            <a class="btn js-book magnet" data-palvelu="kokoAuto" href="#"><span>Varaa</span><b aria-hidden="true">→</b></a>
+          </article>
+          <article class="card tilt reveal" style="--d:.2s">
+            <span class="card-num">03</span>
+            <h3>Pesu</h3>
+            <p>Sisä- ja ulkopesu, myös tummennuksen yhteydessä.</p>
+            <p class="price"><small>alk.</small> <b>TODO</b> €</p>
+            <ul><li>Käsinpesu</li><li>Sisäpuhdistus valittavissa</li></ul>
+            <a class="btn btn-ghost js-book" href="#"><span>Varaa</span></a>
+          </article>
+        </div>
+        <p class="fine reveal">Hinnat sisältävät ALV:n. Kysy tarjous muista palveluista lomakkeella. <!-- TODO: vahvista ALV --></p>
+      </div>
+    </section>
+
+    <!-- ============ AJANVARAUS (Kalentio upotettuna) ============ -->
+    <section class="section alt" id="varaa">
+      <div class="wrap">
+        <header class="sec-head reveal">
+          <p class="eyebrow"><span class="num">03</span>Ajanvaraus</p>
+          <h2>Varaa <span class="red">aika</span></h2>
+          <p class="sub">Valitse palvelu ja sopiva aika. Saat vahvistuksen sähköpostiin.</p>
+        </header>
+        <div class="booking reveal" id="booking">
+          <button class="booking-load" id="bookingLoad" type="button">
+            <span>Avaa ajanvaraus</span>
+            <small>Ajanvaraus ladataan Kalentio-palvelusta (kalentio.fi).</small>
+          </button>
+        </div>
+        <p class="fine">Eikö varaus aukea? <a class="js-book-link" href="#" target="_blank" rel="noopener">Avaa ajanvaraus omalle sivulleen</a>.</p>
+      </div>
+    </section>
+
+    <!-- ============ TYÖT ============ -->
+    <section class="section" id="tyot">
+      <div class="bgword" aria-hidden="true">WORK</div>
+      <div class="wrap">
+        <header class="sec-head reveal">
+          <p class="eyebrow"><span class="num">04</span>Työt</p>
+          <h2>Tuoreimmat <span class="red">projektit</span></h2>
+        </header>
+        <!-- TODO: korvaa .ph-ruudut kuvilla: <figure class="shot reveal"><img src="assets/tyot/auto1.webp" alt="Audi A4, takalasit 20 %" loading="lazy"><figcaption>Audi A4 · 20 %</figcaption></figure> -->
+        <div class="gallery">
+          <figure class="shot ph reveal"><span>Kuva 1</span><figcaption>Automalli · 20 %</figcaption></figure>
+          <figure class="shot ph reveal" style="--d:.08s"><span>Kuva 2</span><figcaption>Automalli · 5 %</figcaption></figure>
+          <figure class="shot ph reveal" style="--d:.16s"><span>Kuva 3</span><figcaption>Automalli · 35 %</figcaption></figure>
+          <figure class="shot ph reveal"><span>Kuva 4</span><figcaption>Automalli · 20 %</figcaption></figure>
+          <figure class="shot ph reveal" style="--d:.08s"><span>Kuva 5</span><figcaption>Automalli · 50 %</figcaption></figure>
+          <figure class="shot ph reveal" style="--d:.16s"><span>Kuva 6</span><figcaption>Automalli · 5 %</figcaption></figure>
+        </div>
+        <div class="center reveal"><a class="btn btn-ghost js-ig magnet" href="#" target="_blank" rel="noopener"><span>Lisää töitä Instagramissa</span><b aria-hidden="true">↗</b></a></div>
+      </div>
+    </section>
+
+    <!-- ============ ASIAKKAAT ============ -->
+    <section class="section alt" id="arvostelut">
+      <div class="wrap">
+        <header class="sec-head reveal">
+          <p class="eyebrow"><span class="num">05</span>Asiakkaat</p>
+          <h2>Mitä <span class="red">kuskit</span> sanoo</h2>
+        </header>
+        <!-- TODO: oikeat palautteet. Kysy lupa nimen käyttöön. -->
+        <div class="cards">
+          <figure class="quote tilt reveal"><div class="stars" aria-label="5 tähteä">★★★★★</div><blockquote>”TODO: asiakkaan palaute tummennuksesta.”</blockquote><figcaption><b>TODO Nimi</b><span>Automalli · 20 %</span></figcaption></figure>
+          <figure class="quote tilt reveal" style="--d:.1s"><div class="stars" aria-label="5 tähteä">★★★★★</div><blockquote>”TODO: asiakkaan palaute tummennuksesta.”</blockquote><figcaption><b>TODO Nimi</b><span>Automalli · 5 %</span></figcaption></figure>
+          <figure class="quote tilt reveal" style="--d:.2s"><div class="stars" aria-label="5 tähteä">★★★★★</div><blockquote>”TODO: asiakkaan palaute tummennuksesta.”</blockquote><figcaption><b>TODO Nimi</b><span>Automalli · 35 %</span></figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ MEISTÄ ============ -->
+    <section class="section" id="meista">
+      <div class="bgword" aria-hidden="true">CREW</div>
+      <div class="wrap about">
+        <div class="about-img reveal-l"><div class="ph tall"><span>Kuva tekijästä</span></div><div class="about-tag">Perustaja<br><b>TODO Nimi</b></div></div>
+        <div class="about-txt reveal">
+          <p class="eyebrow"><span class="num">06</span>Meistä</p>
+          <h2>Autot on <span class="red">intohimo</span></h2>
+          <p>TODO: Lyhyt tarina. Miten päädyit tummennuksen pariin, millainen auto sinulla on ja miksi teet tätä. Pari rehellistä lausetta riittää.</p>
+          <p>TODO: Mitä lupaat asiakkaalle, esim. siisti jälki, selkeä hinta ja aikataulussa pysyminen.</p>
+          <a class="btn btn-ghost magnet" href="#yhteys"><span>Ota yhteyttä</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ UKK ============ -->
+    <section class="section alt" id="ukk">
+      <div class="wrap narrow">
+        <header class="sec-head reveal">
+          <p class="eyebrow"><span class="num">07</span>UKK</p>
+          <h2>Usein <span class="red">kysyttyä</span></h2>
+        </header>
+        <!-- TODO: tarkista vastaukset -->
+        <div class="faq reveal">
+          <details><summary>Mitä tummennus maksaa?</summary><p>Hinta riippuu automallista ja ikkunoiden määrästä. Katso alkuhinnat hinnastosta tai pyydä tarjous lomakkeella.</p></details>
+          <details><summary>Kauanko asennus kestää?</summary><p>TODO: tyypillisesti muutaman tunnin. Vahvista oikea aika.</p></details>
+          <details><summary>Onko tummennus laillinen?</summary><p>Tuulilasin ja etusivuikkunoiden valonläpäisylle on lakisääteinen vähimmäisvaatimus. Takana tummennus on vapaampaa. Kerromme varauksen yhteydessä mikä sopii juuri sinun autoosi. <!-- TODO: tarkista raja Traficomilta --></p></details>
+          <details><summary>Milloin ikkunat saa laskea alas?</summary><p>TODO: yleensä muutaman päivän kuluttua. Lisää kalvon valmistajan ohje.</p></details>
+          <details><summary>Onko tummennuksella takuu?</summary><p>TODO: takuun kesto ja ehdot.</p></details>
+          <details><summary>Miten tummennettuja ikkunoita pestään?</summary><p>TODO: hoito-ohje, esim. ei hankaavia aineita eikä ammoniakkipohjaisia pesuaineita.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ YHTEYS ============ -->
+    <section class="section" id="yhteys">
+      <div class="bgword" aria-hidden="true">HELLO</div>
+      <div class="wrap">
+        <header class="sec-head reveal">
+          <p class="eyebrow"><span class="num">08</span>Yhteys</p>
+          <h2>Löydät <span class="red">meidät</span> täältä</h2>
+        </header>
+        <div class="contact">
+          <div class="contact-info reveal-l">
+            <address>
+              <p class="addr" data-cfg="osoite"></p>
+              <p><a class="big-link" data-cfg-href="tel" data-cfg="puhelin"></a></p>
+              <p><a class="big-link" data-cfg-href="mailto" data-cfg="email"></a></p>
+              <p class="muted" data-cfg="aukiolo"></p>
+            </address>
+            <div class="social">
+              <a class="soc js-ig magnet" href="#" aria-label="Instagram" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+              </a>
+              <a class="soc js-tt magnet" href="#" aria-label="TikTok" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M16.6 3c.3 2.3 1.7 3.9 3.9 4.1v3.1c-1.4 0-2.7-.4-3.9-1.2v6.2c0 3.2-2.6 5.8-5.8 5.8S5 18.4 5 15.2s2.6-5.8 5.8-5.8c.3 0 .6 0 .9.1v3.2a2.7 2.7 0 1 0 1.8 2.5V3h3.1z"/></svg>
+              </a>
+            </div>
+            <div class="map" id="map">
+              <button class="map-load" id="mapLoad" type="button">
+                <span>Näytä kartta</span>
+                <small>Kartta ladataan OpenStreetMapista. Lataus voi välittää IP-osoitteesi kolmannelle osapuolelle.</small>
+              </button>
+            </div>
+          </div>
+
+          <form class="form reveal" id="contactForm" action="https://api.web3forms.com/submit" method="POST">
+            <h3>Kysy tummennuksesta</h3>
+            <input type="hidden" name="access_key" id="formKey" value="">
+            <input type="hidden" name="subject" value="Uusi yhteydenotto tintstudio.fi">
+            <input type="hidden" name="from_name" value="tintstudio.fi">
+            <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off">
+            <div class="row2">
+              <label>Nimi<input name="nimi" required autocomplete="name"></label>
+              <label>Puhelin<input name="puhelin" type="tel" autocomplete="tel"></label>
+            </div>
+            <label>Sähköposti<input name="email" type="email" required autocomplete="email"></label>
+            <div class="row2">
+              <label>Auto (merkki, malli, vuosi)<input name="auto"></label>
+              <label>Palvelu
+                <select name="palvelu"><option>Takalasien tummennus</option><option>Koko auton tummennus</option><option>Pesu</option><option>Muu / en tiedä</option></select>
+              </label>
+            </div>
+            <label>Viesti<textarea name="viesti" rows="4" placeholder="Mitä ikkunoita haluat tummentaa ja mikä sävy kiinnostaa?"></textarea></label>
+            <label class="check"><input type="checkbox" name="suostumus" required> Hyväksyn, että tietojani käytetään yhteydenottoon. Lue <a href="tietosuoja.html">tietosuojaseloste</a>.</label>
+            <button class="btn magnet" type="submit"><span>Lähetä viesti</span><b aria-hidden="true">→</b></button>
+            <p class="form-msg" id="formMsg" role="status"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ LOPPU-CTA ============ -->
+    <section class="final">
+      <div class="final-word" aria-hidden="true"><span>TINT</span><span>TINT</span><span>TINT</span></div>
+      <div class="wrap reveal">
+        <h2>Valmis <span class="red">pimentämään?</span></h2>
+        <p>Varaa aika netissä, se vie minuutin.</p>
+        <a class="btn btn-lg js-book magnet" data-palvelu="pesu" href="#"><span>Varaa aika</span><b aria-hidden="true">→</b></a>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ ALAPALKKI ============ -->
+  <footer class="site-footer">
+    <div class="wrap foot">
+      <div>
+        <div class="logo logo-sm"><span class="lt"><i>T</i><i>I</i><i>N</i><i>T</i></span><span class="ls">STUDIO</span></div>
+        <p class="muted"><span data-cfg="yritys"></span> · Y-tunnus <span data-cfg="ytunnus"></span></p>
+        <p class="muted" data-cfg="osoite"></p>
+      </div>
+      <nav aria-label="Alavalikko">
+        <a href="tietosuoja.html">Tietosuoja</a>
+        <a href="evasteet.html">Evästeet</a>
+        <a href="kayttoehdot.html">Käyttöehdot</a>
+      </nav>
+    </div>
+    <div class="wrap copy">© <span id="year"></span> Tint Studio. Kaikki oikeudet pidätetään.</div>
+  </footer>
+
+  <a class="sticky-book js-book" href="#">Varaa aika →</a>
+
+  <script src="js/config.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

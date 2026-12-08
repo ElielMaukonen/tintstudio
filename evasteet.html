@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Evästeet | Tint Studio</title>
+  <meta name="description" content="Tint Studion sivusto ei käytä seuranta- tai mainosevästeitä. Tässä kerrotaan, mitä selaimeen tallennetaan.">
+  <meta name="theme-color" content="#0a0a0b">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Siirry sisältöön</a>
+  <header class="site-header scrolled">
+    <div class="wrap bar">
+      <a href="index.html" class="logo logo-sm" aria-label="Tint Studio, etusivulle"><span class="lt"><i>T</i><i>I</i><i>N</i><i>T</i></span><span class="ls">STUDIO</span></a>
+      <a class="btn btn-ghost btn-sm" style="margin-left:auto;display:inline-flex" href="index.html"><span>← Etusivulle</span></a>
+    </div>
+  </header>
+  <main id="main" class="wrap doc">
+    <h1>Evästeet</h1>
+    <p class="muted">Päivitetty 8.12.2026</p>
+
+    <p><b>Lyhyesti:</b> sivusto ei käytä seuranta-, analytiikka- eikä mainosevästeitä, joten emme kysy evästeille hyväksyntää. Ulkopuoliset palvelut, kuten kartta ja ajanvaraus, ladataan vasta, kun itse avaat ne.</p>
+
+    <h2>Mikä on eväste</h2>
+    <p>Eväste on pieni tekstitiedosto, jonka sivusto tallentaa selaimeesi. Samaan tapaan toimivat myös selaimen muut tallennustavat, kuten <i>sessionStorage</i> ja <i>localStorage</i>. Tässä sivussa käsittelemme ne kaikki yhdessä.</p>
+
+    <h2>Mitä sivusto tallentaa</h2>
+    <div class="table-wrap">
+    <table class="cookies">
+      <thead><tr><th scope="col">Nimi</th><th scope="col">Tyyppi</th><th scope="col">Tarkoitus</th><th scope="col">Kesto</th></tr></thead>
+      <tbody>
+        <tr><td><code>introSeen</code></td><td>sessionStorage</td><td>Muistaa, että aloitusanimaatio on jo näytetty, jotta se ei toistu joka sivunlatauksella.</td><td>Kunnes suljet selaimen välilehden</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <p>Tämä tallennus on välttämätön sivuston käyttöliittymän toiminnalle, eikä se sisällä henkilötietoja, joten se ei vaadi suostumusta.</p>
+    <!-- TODO: Jos lisäät Google Analyticsin tai Meta Pixelin, tarvitaan suostumusbanneri. -->
+
+    <h2>Ulkopuoliset palvelut</h2>
+    <p>Nämä palvelut ladataan vain, jos avaat ne itse. Silloin niihin sovelletaan palveluntarjoajan omia eväste- ja tietosuojakäytäntöjä.</p>
+    <ul>
+      <li><b>Ajanvaraus (Kalentio)</b>: ladataan, kun painat ”Avaa ajanvaraus” tai varausnappia. Kalentio voi tallentaa selaimeesi tietoja varauksen toimimiseksi, ja yhteystietosi vain, jos valitset varauslomakkeessa niiden muistamisen.</li>
+      <li><b>Kartta (OpenStreetMap)</b>: ladataan, kun painat ”Näytä kartta”.</li>
+      <li><b>Instagram ja TikTok</b>: linkit avaavat palvelun uuteen välilehteen. Sivustolle ei ole upotettu niiden sisältöä.</li>
+    </ul>
+
+    <h2>Tallennusten poistaminen</h2>
+    <p>Voit poistaa evästeet ja muut tallennetut tiedot milloin tahansa selaimesi asetuksista. Sivusto toimii silti normaalisti.</p>
+    <p>Lisätietoja henkilötietojen käsittelystä löydät <a href="tietosuoja.html">tietosuojaselosteesta</a>.</p>
+
+  </main>
+  <footer class="site-footer">
+    <div class="wrap foot">
+      <div>
+        <p class="muted"><span data-cfg="yritys"></span> · Y-tunnus <span data-cfg="ytunnus"></span></p>
+        <p class="muted" data-cfg="osoite"></p>
+      </div>
+      <nav aria-label="Alavalikko">
+        <a href="tietosuoja.html">Tietosuoja</a>
+        <a href="evasteet.html">Evästeet</a>
+        <a href="kayttoehdot.html">Käyttöehdot</a>
+      </nav>
+    </div>
+    <div class="wrap copy">© <span id="year"></span> Tint Studio</div>
+  </footer>
+  <script src="js/config.js"></script>
+  <script src="js/legal.js"></script>
+</body>
+</html>
