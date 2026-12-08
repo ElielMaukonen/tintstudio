@@ -116,9 +116,9 @@
   function setSplit() {
     var v = +split.value;
     divider.style.left = v + '%';
-    /* SVG skaalautuu laatikkoon (meet): muunnetaan näytön % SVG-koordinaateiksi */
-    var r = svg.getBoundingClientRect(), k = Math.min(r.width / 780, r.height / 440);
-    var x = 30 + (v / 100 * r.width - (r.width - 780 * k) / 2) / k;
+    /* SVG skaalautuu laatikkoon (slice): muunnetaan näytön % SVG-koordinaateiksi */
+    var r = svg.getBoundingClientRect(), k = Math.max(r.width / 752, r.height / 596);
+    var x = 44 + (v / 100 * r.width - (r.width - 752 * k) / 2) / k;
     filmClip.setAttribute('x', x.toFixed(1));
   }
   split.addEventListener('input', setSplit);
